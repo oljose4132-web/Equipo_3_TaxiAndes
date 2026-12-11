@@ -12,6 +12,8 @@
     python -m taxiandes.probar ruta                              # agenda de la imagen, salida 07:45
     python -m taxiandes.probar ruta 09:00                        # otra hora de salida
     python -m taxiandes.probar ruta 07:45 maletas_ana=3          # control de capacidad
+    python -m taxiandes.probar agenda [ruta_imagen]              # lee agenda con Gemini Vision
+    python -m taxiandes.probar registro                          # prueba control + registro .txt
 """
 from __future__ import annotations
 
@@ -122,6 +124,23 @@ def ruta(args: list[str]) -> None:
     print(f"\nMapa: {r.get('mapa')}")
 
 
+def agenda(args: list[str]) -> None:
+    from .agente_multimodal import leer_agenda_imagen
+
+    ruta_img = args[0] if args else "imagenes/agenda_carreras.png"
+    print(f"\n### agenda (multimodal): {ruta_img}")
+    print(json.dumps(json.loads(leer_agenda_imagen.invoke({"ruta_imagen": ruta_img})),
+                     ensure_ascii=False, indent=2))
+
+
+def registro() -> None:
+    from .agente_registro import registrar_carrera
+
+    print("\n### registro (control de dato faltante):")
+    print(json.dumps(json.loads(registrar_carrera.invoke({"pasajero": "Ana", "recogida": "La Carolina"})),
+                     ensure_ascii=False, indent=2))
+
+
 def main() -> None:
     if len(sys.argv) >= 2 and sys.argv[1] == "cobro":
         cobro(sys.argv[2:])
@@ -129,6 +148,10 @@ def main() -> None:
         viaje(sys.argv[2:])
     elif len(sys.argv) >= 2 and sys.argv[1] == "ruta":
         ruta(sys.argv[2:])
+    elif len(sys.argv) >= 2 and sys.argv[1] == "agenda":
+        agenda(sys.argv[2:])
+    elif len(sys.argv) >= 2 and sys.argv[1] == "registro":
+        registro()
     elif len(sys.argv) >= 2 and sys.argv[1] == "control":
         for tipo, texto in CONTROL:
             ejecutar(tipo, texto)
