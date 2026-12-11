@@ -1,0 +1,240 @@
+FICHAS DE LUGARES FRECUENTES — TERMINALES, AEROPUERTO, HOSPITALES, CENTROS COMERCIALES Y ZONAS DE QUITO
+Fuente: OpenStreetMap, consultado con Nominatim (la misma búsqueda que usa ox.geocode de osmnx) el 09/12/2026.
+Cada ficha indica en "Fuente coordenada" el elemento de OpenStreetMap (tipo e id) del que salió la coordenada;
+se puede revisar en https://www.openstreetmap.org/<tipo>/<id>.
+Formato: una ficha por lugar, separadas por "---". Los campos ID, LATITUD, LONGITUD y "Fuente coordenada"
+van a la METADATA del chunk, no al texto que se convierte en embedding.
+El campo "Alias" recoge los nombres populares con que los pasajeros suelen referirse al lugar.
+Archivo agregado por el equipo (tarea de datos del enunciado). La Basílica del Voto Nacional no se repite aquí
+porque ya aparece en fichas_lugares_referencia.txt.
+
+---
+ID: FRE-001
+Nombre: Terminal Terrestre Quitumbe
+Tipo: terminal terrestre
+Alias: Terminal del Sur; Terminal de Quitumbe; terminal interprovincial sur
+Dirección: Av. Cóndor Ñan, Quitumbe
+Parroquia: Quitumbe
+Fuente coordenada: OpenStreetMap node 890878123
+LATITUD: -0.295511
+LONGITUD: -78.555789
+---
+ID: FRE-002
+Nombre: Terminal Terrestre Carcelén
+Tipo: terminal terrestre
+Alias: Terminal del Norte; Terminal de Carcelén; terminal interprovincial norte
+Dirección: Av. General Eloy Alfaro, Carcelén
+Parroquia: Carcelén
+Fuente coordenada: OpenStreetMap way 82583858
+LATITUD: -0.099999
+LONGITUD: -78.470024
+---
+ID: FRE-003
+Nombre: Aeropuerto Internacional Mariscal Sucre
+Tipo: aeropuerto
+Alias: Aeropuerto de Quito; Aeropuerto de Tababela; el aeropuerto; UIO
+Dirección: Tababela (fuera del grafo de calles; aplica la tarifa fija de la sección 5 del tarifario)
+Parroquia: Tababela
+Fuente coordenada: OpenStreetMap node 7417566872 (punto de salidas del terminal de pasajeros)
+LATITUD: -0.124402
+LONGITUD: -78.359831
+---
+ID: FRE-004
+Nombre: Terminal La Ofelia
+Tipo: terminal de transporte urbano (Metrovía)
+Alias: La Ofelia; terminal Ofelia
+Dirección: calle N69, Ponceano (según OpenStreetMap)
+Parroquia: Ponceano
+Fuente coordenada: OpenStreetMap node 4226174076
+LATITUD: -0.109863
+LONGITUD: -78.487928
+---
+ID: FRE-005
+Nombre: Terminal Río Coca
+Tipo: terminal de transporte urbano (Ecovía)
+Alias: Río Coca; terminal de la Ecovía norte
+Dirección: Av. Río Coca, Jipijapa
+Parroquia: Jipijapa
+Fuente coordenada: OpenStreetMap way 150172881
+LATITUD: -0.163748
+LONGITUD: -78.472798
+---
+ID: FRE-006
+Nombre: Terminal El Labrador
+Tipo: terminal de transporte urbano (Trolebús y Metro de Quito)
+Alias: El Labrador; estación El Labrador
+Dirección: Av. Río Amazonas, Kennedy
+Parroquia: Kennedy
+Fuente coordenada: OpenStreetMap way 964071397
+LATITUD: -0.155445
+LONGITUD: -78.486323
+---
+ID: FRE-007
+Nombre: Hospital Carlos Andrade Marín
+Tipo: hospital (centro de salud)
+Alias: HCAM; Hospital del IESS; el Andrade Marín; Hospital del Seguro
+Dirección: Av. 18 de Septiembre y Ayacucho, Miraflores Bajo
+Parroquia: San Juan
+Fuente coordenada: OpenStreetMap way 1101691224
+LATITUD: -0.205130
+LONGITUD: -78.504830
+---
+ID: FRE-008
+Nombre: Hospital Eugenio Espejo
+Tipo: hospital (centro de salud)
+Alias: el Eugenio Espejo; Hospital Espejo
+Dirección: Av. Gran Colombia y Yaguachi
+Parroquia: Itchimbía
+Fuente coordenada: OpenStreetMap way 717440316
+LATITUD: -0.215171
+LONGITUD: -78.497937
+---
+ID: FRE-009
+Nombre: Hospital Metropolitano
+Tipo: hospital (centro de salud)
+Alias: el Metropolitano
+Dirección: Av. Mariana de Jesús y Nicolás Arteta, La Granja
+Parroquia: Belisario Quevedo
+Fuente coordenada: OpenStreetMap node 4311908291
+LATITUD: -0.183004
+LONGITUD: -78.503714
+---
+ID: FRE-010
+Nombre: Hospital Pediátrico Baca Ortiz
+Tipo: hospital (centro de salud)
+Alias: Baca Ortiz; hospital de niños
+Dirección: Av. 6 de Diciembre y Av. Colón
+Parroquia: Mariscal Sucre
+Fuente coordenada: OpenStreetMap way 31135580
+LATITUD: -0.203082
+LONGITUD: -78.486335
+---
+ID: FRE-011
+Nombre: Hospital Vozandes
+Tipo: hospital (centro de salud)
+Alias: Vozandes; Hospital Voz Andes
+Dirección: Av. Juan José Villalengua, Rumipamba
+Parroquia: Rumipamba
+Fuente coordenada: OpenStreetMap way 447248869
+LATITUD: -0.172799
+LONGITUD: -78.489414
+---
+ID: FRE-012
+Nombre: Hospital Pablo Arturo Suárez
+Tipo: hospital (centro de salud)
+Alias: el Pablo Arturo Suárez
+Dirección: Ángel Ludeña, Cotocollao
+Parroquia: Cotocollao
+Fuente coordenada: OpenStreetMap way 1012562193
+LATITUD: -0.127412
+LONGITUD: -78.496890
+---
+ID: FRE-013
+Nombre: Hospital General Enrique Garcés
+Tipo: hospital (centro de salud)
+Alias: el Enrique Garcés; Hospital del Sur de Chilibulo
+Dirección: Calle Enrique Garcés, La Dolorosa de Chilibulo
+Parroquia: Chilibulo
+Fuente coordenada: OpenStreetMap way 31134989
+LATITUD: -0.244435
+LONGITUD: -78.541185
+---
+ID: FRE-014
+Nombre: Hospital Gineco Obstétrico Isidro Ayora
+Tipo: hospital (centro de salud)
+Alias: la Maternidad Isidro Ayora; la Isidro Ayora
+Dirección: Av. Gran Colombia, junto al Hospital Eugenio Espejo
+Parroquia: Itchimbía
+Fuente coordenada: OpenStreetMap way 717440311
+LATITUD: -0.215007
+LONGITUD: -78.499970
+---
+ID: FRE-015
+Nombre: Hospital IESS Quito Sur
+Tipo: hospital (centro de salud)
+Alias: Hospital del IESS del Sur; IESS Sur
+Dirección: Calle Pinllopata, San Bartolo
+Parroquia: San Bartolo
+Fuente coordenada: OpenStreetMap way 107938379
+LATITUD: -0.257417
+LONGITUD: -78.525238
+---
+ID: FRE-016
+Nombre: Quicentro Shopping
+Tipo: centro comercial
+Alias: Quicentro Norte; el Quicentro
+Dirección: Av. Naciones Unidas y Av. 6 de Diciembre
+Parroquia: Iñaquito
+Fuente coordenada: OpenStreetMap way 31143135
+LATITUD: -0.176292
+LONGITUD: -78.479249
+---
+ID: FRE-017
+Nombre: Quicentro Sur
+Tipo: centro comercial
+Alias: Quicentro del Sur
+Dirección: Av. Morán Valverde, Solanda
+Parroquia: Solanda
+Fuente coordenada: OpenStreetMap way 471645998
+LATITUD: -0.285976
+LONGITUD: -78.543200
+---
+ID: FRE-018
+Nombre: Centro Comercial El Recreo
+Tipo: centro comercial
+Alias: El Recreo; el Recreo
+Dirección: Av. Pedro Vicente Maldonado, Villaflora
+Parroquia: La Magdalena
+Fuente coordenada: OpenStreetMap node 315000997
+LATITUD: -0.252594
+LONGITUD: -78.522470
+---
+ID: FRE-019
+Nombre: Centro Comercial Iñaquito
+Tipo: centro comercial
+Alias: CCI; el CCI
+Dirección: Av. Amazonas N36-152 y Naciones Unidas
+Parroquia: Iñaquito
+Fuente coordenada: OpenStreetMap way 31150596
+LATITUD: -0.177661
+LONGITUD: -78.484739
+---
+ID: FRE-020
+Nombre: Mall El Jardín
+Tipo: centro comercial
+Alias: El Jardín; Centro Comercial El Jardín
+Dirección: Av. de la República y Av. Amazonas
+Parroquia: Iñaquito
+Fuente coordenada: OpenStreetMap way 798075870
+LATITUD: -0.190190
+LONGITUD: -78.487031
+---
+ID: FRE-021
+Nombre: Centro Comercial El Condado
+Tipo: centro comercial
+Alias: El Condado Shopping; el Condado
+Dirección: Plaza Egipto, El Condado (según OpenStreetMap)
+Parroquia: El Condado
+Fuente coordenada: OpenStreetMap way 307342021
+LATITUD: -0.103707
+LONGITUD: -78.490591
+---
+ID: FRE-022
+Nombre: Centro Comercial El Bosque
+Tipo: centro comercial
+Alias: El Bosque; Bosque Shopping
+Dirección: Av. del Parque y Alonso de Torres
+Parroquia: Rumipamba
+Fuente coordenada: OpenStreetMap way 31142301
+LATITUD: -0.161976
+LONGITUD: -78.497816
+---
+ID: FRE-023
+Nombre: La Mariscal (Plaza Foch)
+Tipo: zona / barrio
+Alias: La Mariscal; Plaza Foch; la Foch; la Zona Rosa; Mariscal Sucre
+Dirección: Calle Mariscal Foch y Reina Victoria (centro del barrio La Mariscal)
+Parroquia: Mariscal Sucre
+Fuente coordenada: OpenStreetMap way 30446542 (Plaza Foch; la búsqueda "La Mariscal, Quito" devuelve un punto fuera de la ciudad, por eso se usa la plaza como referencia del barrio)
+LATITUD: -0.202900
+LONGITUD: -78.491054

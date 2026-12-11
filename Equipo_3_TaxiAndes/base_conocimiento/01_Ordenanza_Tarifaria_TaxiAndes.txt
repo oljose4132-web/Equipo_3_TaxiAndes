@@ -1,0 +1,40 @@
+TAXIANDES COOPERATIVA DE TRANSPORTE
+TARIFARIO OFICIAL DE CARRERAS
+(Documento ficticio para fines de evaluación del semillero. Los valores no corresponden a la tarifa vigente del Distrito Metropolitano de Quito.)
+
+1. OBJETIVO
+Establecer cómo se calcula el cobro de cada carrera de los taxis de TaxiAndes.
+
+2. COMPONENTES DE LA TARIFA
+- Arranque (bandera): USD 0,50.
+- Valor por kilómetro recorrido: USD 0,40.
+- Valor por minuto de espera o tráfico detenido: USD 0,10.
+Cobro de la carrera = arranque + (km × 0,40) + (minutos de espera × 0,10).
+
+3. HORARIO DIURNO Y NOCTURNO
+- Tarifa diurna: de 06:00 a 18:59.
+- Tarifa nocturna: de 19:00 a 05:59. En horario nocturno el valor por kilómetro sube a USD 0,45; el arranque y el minuto de espera no cambian.
+La tarifa se define por la hora en que el pasajero sube al taxi.
+
+4. CARRERA MÍNIMA
+- Diurna: USD 1,45.
+- Nocturna: USD 1,75.
+Si el cálculo de la sección 2 da un valor menor, se cobra la carrera mínima.
+
+5. TARIFAS FIJAS ESPECIALES
+- Cualquier punto del hipercentro al Aeropuerto Internacional Mariscal Sucre (Tababela) o viceversa: USD 26,00 fijos, sin taxímetro.
+- Al terminal terrestre de Quitumbe o al de Carcelén se cobra por taxímetro más un recargo de USD 1,00.
+
+6. EQUIPAJE Y RECARGOS
+- Equipaje de mano: sin costo.
+- Cada maleta grande adicional a la primera: USD 0,50.
+- No se cobra recargo por mascotas pequeñas en transportadora.
+
+7. DESCUENTOS
+Las personas adultas mayores (65 años o más) y las personas con discapacidad tienen un 50 % de descuento sobre el valor calculado. El descuento no se aplica sobre las tarifas fijas especiales de la sección 5 y el resultado nunca puede ser menor a la mitad de la carrera mínima.
+
+8. REDONDEO
+El valor final se redondea a los 5 centavos más cercanos (por ejemplo, USD 3,12 se cobra USD 3,10 y USD 3,13 se cobra USD 3,15).
+
+9. KILÓMETROS EN VACÍO
+Los kilómetros que el taxi recorre sin pasajero (desde el destino de una carrera hasta la recogida de la siguiente) no se cobran a ningún pasajero. Son un costo para el conductor estimado en USD 0,18 por kilómetro (combustible y desgaste).

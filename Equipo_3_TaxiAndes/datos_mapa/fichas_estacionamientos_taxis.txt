@@ -1,0 +1,3477 @@
+FICHAS DE LUGARES — ESTACIONAMIENTOS DE TAXIS URBANOS DEL CENTRO Y CENTRO-NORTE DE QUITO
+Fuente: Geoportal del Municipio de Quito (estacionamientos_taxis), descargado el 01/12/2026.
+Formato: una ficha por lugar, separadas por "---". Los campos LATITUD y LONGITUD
+deben ir a la METADATA del chunk, no al texto que se convierte en embedding.
+
+---
+ID: TAX-001
+Operadora: Tranporte De Auto Taxi Ejecutivo Nacional Transauten S.A.
+Modalidad: ejecutivo
+Administración zonal: Eugenio Espejo
+Parroquia: San Isidro del Inca
+Sector: San Isidro Del Inca
+Calle: California Alta E15D Y Las Madres
+Referencia: Nomenclatura: E15D
+Tipo de sitio: principal
+Plazas: 31
+LATITUD: -0.148225
+LONGITUD: -78.463628
+---
+ID: TAX-002
+Operadora: Compañía De Taxis Leon & Collaguazo Cocaledac S.A.
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Puengasi
+Sector: Alma Lojana
+Calle: E21B-40 (Francisco Burgos)
+Referencia: S3C (Arteta) Y S3
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.234423
+LONGITUD: -78.482846
+---
+ID: TAX-003
+Operadora: Cooperativa De Transporte En Taxis Volante Tropical
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Centro Historico
+Sector: Chimbacalle
+Calle: La Exposicion
+Referencia: Av. Maldonado
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.230285
+LONGITUD: -78.512746
+---
+ID: TAX-004
+Operadora: Compañía De Taxis Acentaxicenter S.A.
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: San Juan
+Sector: América
+Calle: Alonso De Riquelme
+Referencia: Av. Mariscal Sucre Y Manuel Aguilar
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.206935
+LONGITUD: -78.511640
+---
+ID: TAX-005
+Operadora: Cooperativa De Transporte 24 De Mayo
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Centro Historico
+Sector: Centro Historico
+Calle: 24 De Mayo
+Referencia: Bahia De Caraquez Y Garcia Moreno
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.223467
+LONGITUD: -78.516200
+---
+ID: TAX-006
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis 6 De Marzo Rumiñahui
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Itchimbia
+Sector: Santa Lucia
+Calle: José Tobar
+Referencia: José Andrade Y Mariano Cardena
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.218480
+LONGITUD: -78.485208
+---
+ID: TAX-007
+Operadora: Cooperativa De Transportes Vista Hermosa
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Itchimbia
+Sector: El Dorado
+Calle: Pasaje Francisco Cousin
+Referencia: Yaguachi Y Escalinatas Peatonales
+Tipo de sitio: sucursal 1
+Plazas: 5
+LATITUD: -0.218456
+LONGITUD: -78.496219
+---
+ID: TAX-008
+Operadora: Compañia De Taxis Migrantaxis S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: San Isidro del Inca
+Sector: Nuestra Madre De La Merced
+Calle: De Los Anturios
+Referencia: E15B Y De Las Anonas
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.130536
+LONGITUD: -78.462606
+---
+ID: TAX-009
+Operadora: Cooperativa De Transportes De Taxis Embajador
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Itchimbia
+Sector: San Blas
+Calle: Melchor De Benavides
+Referencia: Angosturas Y Gral. Alfonso Perrier
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.215415
+LONGITUD: -78.487039
+---
+ID: TAX-010
+Operadora: Global Rent A Car Proaño Tituaña Taxi Ejecutivo S.A.
+Modalidad: ejecutivo
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: La Primavera
+Calle: Padre Damian
+Referencia: Diaz De La Madrid N30-71
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.183240
+LONGITUD: -78.510232
+---
+ID: TAX-011
+Operadora: Compañía Su Taxi Express-Miraflores S.A.
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: San Juan
+Sector: San Juan
+Calle: Cotopaxi
+Referencia: Guatemala Y Rubén Dario
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.212293
+LONGITUD: -78.509445
+---
+ID: TAX-012
+Operadora: Cooperativa De Taxis Quito Jardin
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Mariscal Sucre
+Sector: Mariscal Sucre
+Calle: Vicente Ramon Roca
+Referencia: Av. 12 De Octubre Y Tamayo
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.208683
+LONGITUD: -78.491698
+---
+ID: TAX-013
+Operadora: Cooperativa De Automoviles San Fernando N. 11
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: San Roque
+Calle: 18 De Septiembre
+Referencia: Av. 10 De Agosto Y Perez Guerrero
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.205699
+LONGITUD: -78.499490
+---
+ID: TAX-014
+Operadora: Cooperativa Larrea No.36
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: San Juan
+Sector: Larrea
+Calle: 18 De Septiembre
+Referencia: Versalles Y Manuel Larrea
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.205172
+LONGITUD: -78.501163
+---
+ID: TAX-015
+Operadora: Cooperativa De Transporte En Taxis Texeira
+Modalidad: convencional
+Administración zonal: La Mariscal
+Parroquia: Belisario Quevedo
+Sector: Santa Clara De San Millan
+Calle: Versalles Oe3
+Referencia: Gil Ramirez Davalos N22B Y Jeronimo Carrion N22
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.200749
+LONGITUD: -78.499326
+---
+ID: TAX-016
+Operadora: Transporte En Taxis Resend Rued S.A. Taxres
+Modalidad: ejecutivo
+Administración zonal: Eugenio Espejo
+Parroquia: San Isidro del Inca
+Sector: Buenos Aires
+Calle: De Los Olivos
+Referencia: E16A Y 9 De Julio
+Tipo de sitio: principal
+Plazas: 18
+LATITUD: -0.147570
+LONGITUD: -78.459560
+---
+ID: TAX-017
+Operadora: Milian Tax Miliantaxsa S.A.
+Modalidad: ejecutivo
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: Santa Clara De Millan
+Calle: 12 De Agosto Y Humberto Albornoz
+Referencia: Nomenclatura: Oe11-261
+Tipo de sitio: principal
+Plazas: 10
+LATITUD: -0.188288
+LONGITUD: -78.516038
+---
+ID: TAX-018
+Operadora: Corpoejecutivo S.A. Compañía De Servicio Ejecutivo
+Modalidad: ejecutivo
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: Santa Clara De San Milan
+Calle: 7Ma Y Humberto Albornoz
+Referencia: Nomenclatura: N53
+Tipo de sitio: principal
+Plazas: 7
+LATITUD: -0.188173
+LONGITUD: -78.515049
+---
+ID: TAX-019
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis San Blas
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Centro Historico
+Sector: San Blas
+Calle: Jose Antepara
+Referencia: Los Rios Y Vicente Leon
+Tipo de sitio: sucursal 1
+Plazas: 2
+LATITUD: -0.218870
+LONGITUD: -78.504538
+---
+ID: TAX-020
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis La Chorrera
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Rumipamba
+Sector: Nunguilla
+Calle: N32 (Prolongacon De La Mariana De Jesus)
+Referencia: Pasaje De Acceso Al Barrio Pedregal Y Acceso A Bodegas A Bodegas De La Emaapq
+Tipo de sitio: sucursal 1
+Plazas: 6
+LATITUD: -0.181621
+LONGITUD: -78.507243
+---
+ID: TAX-021
+Operadora: Compañía De Taxis Trans Primavera Primaveracity S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Llano Chico
+Sector: Iñaquito Alto
+Calle: Rodrigo Muriel
+Referencia: Juan Diaz
+Tipo de sitio: sucursal 1
+Plazas: 3
+LATITUD: -0.174828
+LONGITUD: -78.501899
+---
+ID: TAX-022
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Itchimbia
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: El Batán
+Calle: María Angelica Carrillo
+Referencia: Av. 6 De Diciembre Y Gregorio Munga
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.174631
+LONGITUD: -78.477004
+---
+ID: TAX-023
+Operadora: Compañía Servicios De Transporte En Taxis Ciudad Metropolitana Transquime S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: Iñaquito
+Calle: Unión Nacional De Periodistas
+Referencia: Nuñez De Vela Y Jorge Drom
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.174476
+LONGITUD: -78.486211
+---
+ID: TAX-024
+Operadora: Compañía De Taxis Taxmonteserin S.A.
+Modalidad: ejecutivo
+Administración zonal: Eugenio Espejo
+Parroquia: Jipijapa
+Sector: Monteserrin
+Calle: Gral Dumas Y Malvas
+Referencia: Nomenclatura: N54-192
+Tipo de sitio: principal
+Plazas: 26
+LATITUD: -0.156652
+LONGITUD: -78.461717
+---
+ID: TAX-025
+Operadora: Operadora De Taxis Ejecutivos Pinarfastservic S.A.
+Modalidad: ejecutivo
+Administración zonal: Eugenio Espejo
+Parroquia: Cochapamba
+Sector: Pinar Alto
+Calle: Manuel Valdivieso Y Calle H
+Referencia: S/D
+Tipo de sitio: principal
+Plazas: 13
+LATITUD: -0.149611
+LONGITUD: -78.503288
+---
+ID: TAX-026
+Operadora: Compañía De Transporte Ejecutivo Luz De Occidente Transocci S.A.
+Modalidad: ejecutivo
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: San Vivcente
+Calle: Alejandro Labaka
+Referencia: Nomenclatura: N32E
+Tipo de sitio: principal
+Plazas: 2
+LATITUD: -0.178483
+LONGITUD: -78.511288
+---
+ID: TAX-027
+Operadora: Coooperativa De Transporte De Pasajeros En Taxis Convencional Y Ejecutivo 30 De Abril
+Modalidad: ejecutivo
+Administración zonal: Manuela Saenz
+Parroquia: Puengasi
+Sector: Sin Nombre 52
+Calle: Calle B / Calle 20
+Referencia: Nomenclatura Lt-6
+Tipo de sitio: principal
+Plazas: 7
+LATITUD: -0.253375
+LONGITUD: -78.491095
+---
+ID: TAX-028
+Operadora: Compañía De Taxis Ejecutivos Alcontax S.A.
+Modalidad: ejecutivo
+Administración zonal: Eugenio Espejo
+Parroquia: Cochapamba
+Sector: S. Lorenzo
+Calle: Teresa Flor
+Referencia: Pasaje E / Nomenclatura N51-39
+Tipo de sitio: principal
+Plazas: 12
+LATITUD: -0.147675
+LONGITUD: -78.506646
+---
+ID: TAX-029
+Operadora: Compañía De Taxis Servicegolden S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Cochapamba
+Sector: El Pinar Alto
+Calle: Manuel Valdiviezo
+Referencia: Mariscal Sucre Y Leonor Stacey
+Tipo de sitio: sucursal 2
+Plazas: 2
+LATITUD: -0.148500
+LONGITUD: -78.498620
+---
+ID: TAX-030
+Operadora: Taxhelechos Compañía De Transporte Ejecutivo S.A.
+Modalidad: ejecutivo
+Administración zonal: Eugenio Espejo
+Parroquia: San Isidro del Inca
+Sector: San Miguel De Amagasí
+Calle: De Las Uvas
+Referencia: Nomenclatura: S/N
+Tipo de sitio: principal
+Plazas: 32
+LATITUD: -0.135945
+LONGITUD: -78.459445
+---
+ID: TAX-031
+Operadora: Cooperativa De Transporte Taxis Miraflores
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: San Juan
+Sector: Miraflores Bajo
+Calle: 18 De Septiembre
+Referencia: Universitaria Y De Armero
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.204459
+LONGITUD: -78.505026
+---
+ID: TAX-032
+Operadora: Cia De Taxis Leon Y Collaguazo Cocaledac S.A.
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Puengasi
+Sector: Esta. Radar Sur
+Calle: Calle C
+Referencia: Calle A
+Tipo de sitio: sucursal 1
+Plazas: 2
+LATITUD: -0.237933
+LONGITUD: -78.477782
+---
+ID: TAX-033
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis 8 De Septiembre
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: Condominios Pichincha
+Calle: Santa Rosa
+Referencia: Estorgio Salgado Y Psje. Diego De Herrera
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.202351
+LONGITUD: -78.508955
+---
+ID: TAX-034
+Operadora: Compañía De Taxi Ejecutivo El Veci S.A.
+Modalidad: ejecutivo
+Administración zonal: Eugenio Espejo
+Parroquia: San Isidro del Inca
+Sector: Ntr. Madre Merced
+Calle: Calle De Las Uvas Y E 16
+Referencia: Nomenclatura: Lote 3
+Tipo de sitio: principal
+Plazas: 39
+LATITUD: -0.136106
+LONGITUD: -78.459999
+---
+ID: TAX-035
+Operadora: Compañía De Transporte De Taxis Ejecutivos Eden Del Valle Transedenvall S.A.
+Modalidad: ejecutivo
+Administración zonal: Manuela Saenz
+Parroquia: Puengasi
+Sector: Sin Nombre 56
+Calle: Pan De Azucar Y Mojanda
+Referencia: Nomenclatura: Lote 8
+Tipo de sitio: principal
+Plazas: 9
+LATITUD: -0.243913
+LONGITUD: -78.483458
+---
+ID: TAX-036
+Operadora: Compañía De Taxis Comitax Comitaxnort S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: San Isidro del Inca
+Sector: Comité Del Pueblo
+Calle: De Los Nardos
+Referencia: De Los Fresnos Y N56A
+Tipo de sitio: principal
+Plazas: 6
+LATITUD: -0.133298
+LONGITUD: -78.469920
+---
+ID: TAX-037
+Operadora: Coooperativa De Transporte De Pasajeros En Taxis Convencional Y Ejecutivo 30 De Abril
+Modalidad: ejecutivo
+Administración zonal: Manuela Saenz
+Parroquia: Puengasi
+Sector: Sin Nombre 49
+Calle: E11 / Calle M
+Referencia: Nomenclatura S6-388
+Tipo de sitio: sucursal 1
+Plazas: 10
+LATITUD: -0.246583
+LONGITUD: -78.498896
+---
+ID: TAX-038
+Operadora: Cooperativa De Transportes En Taxis Carapungo
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: Borja Yerovi
+Calle: N37B El Comercio
+Referencia: Av. De Los Shyris Y E8 Ultimas Noticias
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.175509
+LONGITUD: -78.480993
+---
+ID: TAX-039
+Operadora: Pre-Operadora Megaipiales S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: Dammer
+Calle: Manuel Matheu
+Referencia: Av. Luis Tufiño Y Jorge Icaza
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.129347
+LONGITUD: -78.483673
+---
+ID: TAX-040
+Operadora: Compañía De Transporte En Taxi Ejecutivo Translegarda S.A.
+Modalidad: ejecutivo
+Administración zonal: Eugenio Espejo
+Parroquia: Cochapamba
+Sector: Puerto Alarcon
+Calle: N61A
+Referencia: S/N
+Tipo de sitio: principal
+Plazas: 22
+LATITUD: -0.123625
+LONGITUD: -78.514253
+---
+ID: TAX-041
+Operadora: Taxis Transterminal S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Mariscal Sucre
+Sector: La Floresta
+Calle: Francisco Salazar
+Referencia: Entre Toledo Y Valladolit
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.206227
+LONGITUD: -78.482993
+---
+ID: TAX-042
+Operadora: Compañía De Transporte De Taxis Ejecutivos Eden Del Valle Transedenvall S.A.
+Modalidad: ejecutivo
+Administración zonal: Manuela Saenz
+Parroquia: Puengasi
+Sector: Urbanizacion Eden Del Valle
+Calle: S5A Y E8
+Referencia: Nomenclatura: S5-69
+Tipo de sitio: sucursal 1
+Plazas: 3
+LATITUD: -0.242521
+LONGITUD: -78.491958
+---
+ID: TAX-043
+Operadora: Compañía De Transportes De Taxis Ejecutivos Antenatax S.A.
+Modalidad: ejecutivo
+Administración zonal: Eugenio Espejo
+Parroquia: Cochapamba
+Sector: La Pulida
+Calle: Carlos Alberto Garcia
+Referencia: Oe 10-56
+Tipo de sitio: principal
+Plazas: 14
+LATITUD: -0.136235
+LONGITUD: -78.506845
+---
+ID: TAX-044
+Operadora: Operadora Jvctaxi S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: Julio Matovelle
+Calle: Avenida G. (N51B)
+Referencia: Almeria Y Av. 6 De Diciembre
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.142628
+LONGITUD: -78.473846
+---
+ID: TAX-045
+Operadora: Compañía De Transporte De Taxis Ejecutivos Express Legal S.A. Atupul S.A.
+Modalidad: ejecutivo
+Administración zonal: Eugenio Espejo
+Parroquia: Cochapamba
+Sector: La Pulida
+Calle: Nicolas Espinoza
+Referencia: Ramiro Almeida
+Tipo de sitio: principal
+Plazas: 31
+LATITUD: -0.136935
+LONGITUD: -78.510779
+---
+ID: TAX-046
+Operadora: Compañía De Taxis Ejecutivos Servejquito S.A.
+Modalidad: ejecutivo
+Administración zonal: Manuela Saenz
+Parroquia: Itchimbia
+Sector: Itchimbia
+Calle: Luciano Andrade Marin Y Vicente Solano
+Referencia: Nomeclatura E9-136
+Tipo de sitio: principal
+Plazas: 6
+LATITUD: -0.218185
+LONGITUD: -78.492722
+---
+ID: TAX-047
+Operadora: Compañia Transporte Convecional Taxiexpresscar Victor Hugo Gutierrez S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: San Isidro del Inca
+Sector: San Miguel Amagasi
+Calle: Carlos Arcos
+Referencia: E15E Ay Calle De Los Nogales
+Tipo de sitio: principal
+Plazas: 2
+LATITUD: -0.142861
+LONGITUD: -78.462086
+---
+ID: TAX-048
+Operadora: Compañía De Transporte De Taxis Ejecutivos Expresstaxilan S.A.
+Modalidad: ejecutivo
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: San Isidro Del Inca
+Calle: De Los Guabos Y Calle Manuel Lizarzaburo
+Referencia: S/N
+Tipo de sitio: principal
+Plazas: 22
+LATITUD: -0.149691
+LONGITUD: -78.473380
+---
+ID: TAX-049
+Operadora: Compañia De Taxi Convencional Parroquial Naytrans S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Nayon
+Sector: Central
+Calle: Quito
+Referencia: 19 De Diciembre Y Segundo Corella
+Tipo de sitio: sucursal 1
+Plazas: 3
+LATITUD: -0.158215
+LONGITUD: -78.436646
+---
+ID: TAX-050
+Operadora: Cooperativa De Transporte En Taxis Patria N°9
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Mariscal Sucre
+Sector: San Blas
+Calle: Av. Patria
+Referencia: Av. 10 De Agosto Y Ulpiano Paez
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.206579
+LONGITUD: -78.498954
+---
+ID: TAX-051
+Operadora: Cooperativa Transportes Taxis Santo Domingo 4
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: San Juan
+Sector: San Juan
+Calle: Crnl. Luis Vargas Torres
+Referencia: N11 Galapagos Y N11D Caldas
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.215476
+LONGITUD: -78.506600
+---
+ID: TAX-052
+Operadora: Compañía De Taxis Ejecutivos Alcontax S.A.
+Modalidad: ejecutivo
+Administración zonal: Eugenio Espejo
+Parroquia: Cochapamba
+Sector: San Vicente Florida
+Calle: Antonio Roman Y Antonio Costas
+Referencia: Antonio Costas
+Tipo de sitio: sucursal 1
+Plazas: 9
+LATITUD: -0.147736
+LONGITUD: -78.507206
+---
+ID: TAX-053
+Operadora: Compañía De Taxi Convencional Parroquial Naytrans S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Nayon
+Sector: Central
+Calle: Atahualpa
+Referencia: Antonio Jose De Sucre E Isidro Ayora
+Tipo de sitio: principal
+Plazas: 6
+LATITUD: -0.157359
+LONGITUD: -78.440084
+---
+ID: TAX-054
+Operadora: Compañía De Transporte De Taxis Convencional Periferico Macrorbe S.A
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: El Armero
+Calle: La Gasca
+Referencia: Ingreso A Barrio Armero Y Av. Mariscal Sucre
+Tipo de sitio: sucursal 1
+Plazas: 3
+LATITUD: -0.197682
+LONGITUD: -78.512602
+---
+ID: TAX-055
+Operadora: Compañía Quitotax Sociedad Anonima
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Mariscal Sucre
+Sector: La Floresta
+Calle: Madrid
+Referencia: Pontevedra Y Lugo
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.209342
+LONGITUD: -78.484611
+---
+ID: TAX-056
+Operadora: Compañía De Trasnporte De Taxis Ejecutivos Transejevotax S.A.
+Modalidad: ejecutivo
+Administración zonal: Eugenio Espejo
+Parroquia: San Isidro del Inca
+Sector: Bella Aurora
+Calle: Pasaje B Y Pichincha
+Referencia: Nomenclatura: S/N
+Tipo de sitio: principal
+Plazas: 19
+LATITUD: -0.128676
+LONGITUD: -78.451182
+---
+ID: TAX-057
+Operadora: Cooperativa De Transporte Cumanda N17
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Centro Historico
+Sector: La Recoleta
+Calle: 24 De Mayo
+Referencia: Via Al Ingreso Al Terminal Terrestre Cumanda
+Tipo de sitio: sucursal 3
+Plazas: 0
+LATITUD: -0.229792
+LONGITUD: -78.511290
+---
+ID: TAX-058
+Operadora: Ciudadela De La Fae
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Rumipamba
+Sector: Prof Municipales
+Calle: Telegrafo Primero
+Referencia: Av. La Prensa Y Elia Liut
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.158710
+LONGITUD: -78.488298
+---
+ID: TAX-059
+Operadora: Cooperativa De Transporte En Taxis Obrero Independiente
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Puengasi
+Sector: Chimbacalle
+Calle: Ricardo Izurieta Del Castillo
+Referencia: Entre Nicolas Aguilera Y Magdalena Araujo
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.244260
+LONGITUD: -78.495140
+---
+ID: TAX-060
+Operadora: Cooperativa De Transporte En Taxis Obrero Independiente
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Puengasi
+Sector: Loma De Puengasi
+Calle: E13
+Referencia: Entre Juan Bautista Aguirre Y E14
+Tipo de sitio: sucursal 1
+Plazas: 2
+LATITUD: -0.243712
+LONGITUD: -78.496947
+---
+ID: TAX-061
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Oriental
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Itchimbia
+Sector: El Sena
+Calle: Av. Pichincha-Bahia De Estacionamiento Existente Eb 2Do Ramal (3 Ramales Existentes) Deesde Autip. Rumiñahui A Av. Jose Maria Velasco Ibarra
+Referencia: Av. Jose Maria Velasco Ibarra Y Autop. General Rumiñahui
+Tipo de sitio: sucursal 1
+Plazas: 2
+LATITUD: -0.233227
+LONGITUD: -78.502858
+---
+ID: TAX-062
+Operadora: Cooperativa De Pasajeros En Taxis Cabo Yepez
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: La Libertad
+Sector: Josefina Enriquez
+Calle: Alonso Gomez
+Referencia: Av. De Los Libertadores
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.233233
+LONGITUD: -78.531138
+---
+ID: TAX-063
+Operadora: Cooperativa De Transporte De Pasajeros En Taxis Santa Lucia
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: La Libertad
+Sector: Santa Lucia
+Calle: Francisco Oleary
+Referencia: Gral. Paya Y Gral. Miller
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.232635
+LONGITUD: -78.524600
+---
+ID: TAX-064
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Oriental
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Itchimbia
+Sector: El Sena
+Calle: Av. Pichincha - Ramal Bifurcacion Entre Av. Velasco Ibarra Y Av. Pichincha
+Referencia: Av. Jose Maria Velasco Ibarra Y Av. Pichincha
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.231599
+LONGITUD: -78.503461
+---
+ID: TAX-065
+Operadora: Cooperativa De Taxis Libertad Con Trabajo
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: La Libertad
+Sector: Santa Lucia Baja
+Calle: Francisco Gálvez
+Referencia: General Miller Y Letamendi
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.228518
+LONGITUD: -78.527480
+---
+ID: TAX-066
+Operadora: Cooperativa De Transporte En Taxis La Tola N°52
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Itchimbia
+Sector: La Tola Baja
+Calle: Jose Maria Aguirre
+Referencia: Iquique
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.227766
+LONGITUD: -78.503918
+---
+ID: TAX-067
+Operadora: Cooperativa De Transportes En Taxis Urbanizacion Monjas
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Puengasi
+Sector: Chimbacalle
+Calle: Alfonso Mora Bowen
+Referencia: Carlos Polit
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.227516
+LONGITUD: -78.485714
+---
+ID: TAX-068
+Operadora: Cooperativa De Transporte De Pasajeros En Taxi General Necochea
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Centro Historico
+Sector: El Panecillo
+Calle: Oe6 Necochea
+Referencia: Oe6 Necochea Y S7A
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.227425
+LONGITUD: -78.522124
+---
+ID: TAX-069
+Operadora: Cooperativa De Transporte De Pasajeros En Taxis Super Taxi Cordillera
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Puengasi
+Sector: Orquídeas
+Calle: Gonzalo Escudero
+Referencia: José Ortiz
+Tipo de sitio: sucursal 1
+Plazas: 2
+LATITUD: -0.226289
+LONGITUD: -78.490288
+---
+ID: TAX-070
+Operadora: Compañía De Taxis Convencionales Traxmoises S.A.
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Centro Historico
+Sector: La Tola
+Calle: Los Rios
+Referencia: Entre Chile Y Oña
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.223513
+LONGITUD: -78.505138
+---
+ID: TAX-071
+Operadora: Cooperativa De Transporte De Pasajeros En Taxi Garcia Moreno N°2
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Centro Historico
+Sector: San Roque
+Calle: Benalcázar
+Referencia: Santa Clara Y 24 De Mayo
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.223036
+LONGITUD: -78.516493
+---
+ID: TAX-072
+Operadora: Cooperativa De Transporte De Pasajeros En Taxis Super Taxi Cordillera
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Puengasi
+Sector: Chimbacalle
+Calle: Luis Larenas
+Referencia: Gonzalo Escudero
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.222990
+LONGITUD: -78.489540
+---
+ID: TAX-073
+Operadora: Cooperativa De Transporte De Pasajeros En Taxis Plaza La Indepedencia
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Centro Historico
+Sector: San Roque
+Calle: Benalcázar
+Referencia: Via Peatonal S1C Morales Y Psje. Santa Clara
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.222698
+LONGITUD: -78.516148
+---
+ID: TAX-074
+Operadora: Cooperativa De Transporte Puerta Del Sol 12
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Centro Historico
+Sector: San Diego
+Calle: Imbabura
+Referencia: Loja Y 24 De Mayo
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.221903
+LONGITUD: -78.518409
+---
+ID: TAX-075
+Operadora: Cooperativa De Transporte La Marin No.32
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Centro Historico
+Sector: San Marcos
+Calle: Marquesa De Solanda
+Referencia: Chile Y Montufar
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.221691
+LONGITUD: -78.508755
+---
+ID: TAX-076
+Operadora: Cooperativa De Transporte Plaza Del Teatro
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Centro Historico
+Sector: La Tola
+Calle: Av. Pichincha
+Referencia: Don Bosco Y Chile
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.221849
+LONGITUD: -78.508179
+---
+ID: TAX-077
+Operadora: Cooperativa De Transporte De Taxis Coliseo No.23
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Centro Historico
+Sector: San Blas
+Calle: Pedro Fermin Cevallos
+Referencia: Olmedo Y Manabi
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.220715
+LONGITUD: -78.506981
+---
+ID: TAX-078
+Operadora: Cooperativa De Transporte De Taxis Coliseo No.23
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Centro Historico
+Sector: San Blas
+Calle: Esmeraldas
+Referencia: Pedro Fermin Cevallos Y V. Leon
+Tipo de sitio: sucursal 1
+Plazas: 3
+LATITUD: -0.219770
+LONGITUD: -78.506531
+---
+ID: TAX-079
+Operadora: Cooperativa De Transporte En Taxis San Roque 44
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: La Libertad
+Sector: La Victoria
+Calle: Cumanda
+Referencia: 24 De Mayo Y Libertad
+Tipo de sitio: principal
+Plazas: 6
+LATITUD: -0.218431
+LONGITUD: -78.521681
+---
+ID: TAX-080
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis San Blas
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Centro Historico
+Sector: San Blas
+Calle: N11 Jose Antepara
+Referencia: E3 Pedro Fermin Cevallos Y E4 Vicente León
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.218325
+LONGITUD: -78.505659
+---
+ID: TAX-081
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis 6 De Marzo Rumiñahui
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Itchimbia
+Sector: Santa Lucia
+Calle: Pablo Guevara
+Referencia: Antonio Sierra Y Natalia Vega
+Tipo de sitio: sucursal 1
+Plazas: 3
+LATITUD: -0.217916
+LONGITUD: -78.485035
+---
+ID: TAX-082
+Operadora: Cooperativa De Transporte Flota Alameda
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Itchimbia
+Sector: San Blas
+Calle: Elizalde
+Referencia: Gran Colombia Y Rios
+Tipo de sitio: principal
+Plazas: 2
+LATITUD: -0.216407
+LONGITUD: -78.503695
+---
+ID: TAX-083
+Operadora: Cooperativa De Transportes Vista Hermosa
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Itchimbia
+Sector: El Dorado
+Calle: Pasaje Numa Pompillo Llona
+Referencia: Yaguachi Acceso A Ciencias Medicas
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.215904
+LONGITUD: -78.496810
+---
+ID: TAX-084
+Operadora: Cooperativa De Transporte En Taxis Hermano Miguel N.27
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: San Juan
+Sector: El Tejar
+Calle: Hermano Miguel
+Referencia: El Cebollar Y José Lopez
+Tipo de sitio: sucursal 1
+Plazas: 2
+LATITUD: -0.215687
+LONGITUD: -78.516587
+---
+ID: TAX-085
+Operadora: Cooperativa De Transporte En Taxis Hermano Miguel N.27
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: San Juan
+Sector: San Roque
+Calle: Jose Lopez
+Referencia: Hermano Miguel Y Jose Mejia Lequerica
+Tipo de sitio: principal
+Plazas: 2
+LATITUD: -0.215558
+LONGITUD: -78.516001
+---
+ID: TAX-086
+Operadora: Coopertiva De Transporte En Taxis De La Maternidad Isidro Ayora
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Itchimbia
+Sector: San Blas
+Calle: Sodiro
+Referencia: Gran Colombia Y Rios
+Tipo de sitio: principal
+Plazas: 2
+LATITUD: -0.215491
+LONGITUD: -78.500047
+---
+ID: TAX-087
+Operadora: Cooperativa De Automoviles Vicentina N46
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Itchimbia
+Sector: San Blas
+Calle: La Condamine
+Referencia: Manuel Cajias Y Alvarez
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.215470
+LONGITUD: -78.489755
+---
+ID: TAX-088
+Operadora: Compañía Triangulo De Piedra Servtaxconv S.A.
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Itchimbia
+Sector: Barrio Julio Moreno
+Calle: Seniergues
+Referencia: Telmo Paz Y Miño Y Rufino Marín
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.214629
+LONGITUD: -78.493053
+---
+ID: TAX-089
+Operadora: Coopertiva De Transporte En Taxis De La Maternidad Isidro Ayora
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Itchimbia
+Sector: San Blas
+Calle: Entrada Hos. Eugenio Espejo
+Referencia: Gran Colombia
+Tipo de sitio: sucursal 2
+Plazas: 4
+LATITUD: -0.214596
+LONGITUD: -78.499028
+---
+ID: TAX-090
+Operadora: Cooperativa De Transportes De Automoviles San Juan
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: San Juan
+Sector: San Juan
+Calle: Cuenca
+Referencia: Carchi Y Ruben Dario
+Tipo de sitio: sucursal 1
+Plazas: 2
+LATITUD: -0.213666
+LONGITUD: -78.509431
+---
+ID: TAX-091
+Operadora: Cooperativa De Transporte De Pasajeros En Taxis 29 De Octubre
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Itchimbia
+Sector: San Blas
+Calle: Telmo Paz Y Miño
+Referencia: Gran Colombia
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.213521
+LONGITUD: -78.494865
+---
+ID: TAX-092
+Operadora: Cooperativa De Transportes Libertador 7-B
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: San Juan
+Sector: Larrea
+Calle: Arenas
+Referencia: Entre Av. 10 De Agosto Y Manuel Larrea
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.213428
+LONGITUD: -78.502900
+---
+ID: TAX-093
+Operadora: Cooperativa De Transporte De Pasajeros En Taxis Tiwinza
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Itchimbia
+Sector: El Ejido
+Calle: 6 De Diciembre
+Referencia: Entre Hermanos Pazmiño Y Piedrahita
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.213267
+LONGITUD: -78.500414
+---
+ID: TAX-094
+Operadora: Cooperativa De Transportes En Taxis Basilia
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Mariscal Sucre
+Sector: La Floresta
+Calle: Lugo
+Referencia: Av. Ladron De Guevara Y Pasaje 1
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.212724
+LONGITUD: -78.487321
+---
+ID: TAX-095
+Operadora: Cooperativa De Transporte Taxistas Hospital Militar 42
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: MANUELA SAENZ
+Sector: El Dorado
+Calle: Gran Colombia
+Referencia: Queseras Del Medio Y Telmo Paz Y Miño
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.212590
+LONGITUD: -78.494286
+---
+ID: TAX-096
+Operadora: Coopertiva De Transporte En Taxis De La Maternidad Isidro Ayora
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Itchimbia
+Sector: San Blas
+Calle: Av. 6 De Diciembre
+Referencia: Piedrahita Yjuan Montalvo
+Tipo de sitio: sucursal 1
+Plazas: 4
+LATITUD: -0.212323
+LONGITUD: -78.499215
+---
+ID: TAX-097
+Operadora: Cooperativa Transportes Taxis Santo Domingo 4
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: San Juan
+Sector: San Juan
+Calle: N13 Luis Davila
+Referencia: Oe 4A Deifilio Torres Y Oe5B Estados Unidos
+Tipo de sitio: sucursal 1
+Plazas: 4
+LATITUD: -0.212301
+LONGITUD: -78.506709
+---
+ID: TAX-098
+Operadora: Cooperativa De Transporte En Taaxis Tourist Taxis N° 24
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Itchimbia
+Sector: Julio Moreno D.
+Calle: Av. 12 De Octubre
+Referencia: Vicente Solano Y Nicolas Jimenez
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.212131
+LONGITUD: -78.496414
+---
+ID: TAX-099
+Operadora: Cooperativa De Transportes Taxis Tarqui 10 De Agosto
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Itchimbia
+Sector: San Blas
+Calle: Tarqui
+Referencia: Estrada Y Av. 10 De Agosto
+Tipo de sitio: principal
+Plazas: 8
+LATITUD: -0.211655
+LONGITUD: -78.501111
+---
+ID: TAX-100
+Operadora: Cooperativa De Transporte De Pasajeros En Taxis Artigas
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Mariscal Sucre
+Sector: San Blas
+Calle: Redondel Parque De La Floresta
+Referencia: Coruña Y Madrid
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.210862
+LONGITUD: -78.482307
+---
+ID: TAX-101
+Operadora: Cooperativa De Transporte Ejido
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Itchimbia
+Sector: San Roque
+Calle: Buenos Aires (Prolongacion)
+Referencia: Entre Av. 10 De Agosto Y Tarqui
+Tipo de sitio: principal
+Plazas: 8
+LATITUD: -0.210815
+LONGITUD: -78.500623
+---
+ID: TAX-102
+Operadora: Cooperativa De Transportes De Automoviles San Juan
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: San Juan
+Sector: San Juan
+Calle: Tapi
+Referencia: Haiti Y Guatemala
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.210646
+LONGITUD: -78.511798
+---
+ID: TAX-103
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis 5 De Marzo
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: San Juan
+Sector: San Roque
+Calle: Alvarez De Cuellar
+Referencia: Alvaro De Cevallos Y Ramirez De Arellano
+Tipo de sitio: principal
+Plazas: 6
+LATITUD: -0.209444
+LONGITUD: -78.522133
+---
+ID: TAX-104
+Operadora: Cooperativa De Transporte De Pasajeros En Taxis La Chilena
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: San Juan
+Sector: Ciudadela Amazonas
+Calle: N12 Guatemala
+Referencia: N10 Fray Jose Yepez Pinar Y Oe10B San Mateo
+Tipo de sitio: principal
+Plazas: 2
+LATITUD: -0.209222
+LONGITUD: -78.517974
+---
+ID: TAX-105
+Operadora: Cooperativa De Transporte Ejido
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: San Juan
+Sector: San Roque
+Calle: Bogota
+Referencia: Entre Av. 10 De Agosto Y Salinas
+Tipo de sitio: sucursal 1
+Plazas: 5
+LATITUD: -0.209041
+LONGITUD: -78.500558
+---
+ID: TAX-106
+Operadora: Cooperativa De Transportes De Taxis America No.25
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: San Juan
+Sector: América
+Calle: Mexico
+Referencia: Rio De Janeiro Y Bogota
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.207928
+LONGITUD: -78.505616
+---
+ID: TAX-107
+Operadora: Cooperativa De Transporte De Taxis Silva
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: San Juan
+Sector: Larrea
+Calle: Juan Salinas
+Referencia: Santiago Y Caracas
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.207821
+LONGITUD: -78.500768
+---
+ID: TAX-108
+Operadora: Cooperativa De Transporte Y Turismo Hotel Colon
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Mariscal Sucre
+Sector: San Blas
+Calle: Patria
+Referencia: Amazonas Y Juan Leon Mera
+Tipo de sitio: principal
+Plazas: 10
+LATITUD: -0.207777
+LONGITUD: -78.496881
+---
+ID: TAX-109
+Operadora: Cooperativa De Transportes De Taxis America No.25
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: San Juan
+Sector: América
+Calle: Panama
+Referencia: Rio De Janeiro Y Buenos Aires
+Tipo de sitio: sucursal 1
+Plazas: 2
+LATITUD: -0.207644
+LONGITUD: -78.507950
+---
+ID: TAX-110
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis 5 De Marzo
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: San Juan
+Sector: San Roque
+Calle: El Pinar
+Referencia: Alvaro De Cevallos
+Tipo de sitio: sucursal 1
+Plazas: 3
+LATITUD: -0.207208
+LONGITUD: -78.520716
+---
+ID: TAX-111
+Operadora: Cooperativa De Transporte Automoviles Floresta No. 016
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Mariscal Sucre
+Sector: La Floresta
+Calle: Madrid
+Referencia: Av. 12 De Octubre E Isabel La Catolica
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.207119
+LONGITUD: -78.487309
+---
+ID: TAX-112
+Operadora: Cooperativa De Transporte En Taxis Mejia Lequerica
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: Iñaquito
+Calle: Jose Arizaga
+Referencia: Jorge Drom Y Amazonas
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.170363
+LONGITUD: -78.485017
+---
+ID: TAX-113
+Operadora: Cooperativa Larrea No.36
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: San Juan
+Sector: Larrea
+Calle: Portoviejo
+Referencia: Versalles Y Manuel Larrea
+Tipo de sitio: sucursal 1
+Plazas: 3
+LATITUD: -0.206078
+LONGITUD: -78.501114
+---
+ID: TAX-114
+Operadora: Cooperativa De Automoviles 18 De Septiembre
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Mariscal Sucre
+Sector: San Blas
+Calle: 18 De Septiembre
+Referencia: Entre Av. 10 De Agosto Y Ulpiano Paez
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.205968
+LONGITUD: -78.498289
+---
+ID: TAX-115
+Operadora: Cooperativa De Transporte Taxis Miraflores
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: San Juan
+Sector: Miraflores Bajo
+Calle: Ayacucho
+Referencia: 18 De Septiembre Y Luna Andrade
+Tipo de sitio: sucursal 1
+Plazas: 4
+LATITUD: -0.205109
+LONGITUD: -78.503186
+---
+ID: TAX-116
+Operadora: Cooperativa De Transportes En Taxis Swissotel Quito
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Mariscal Sucre
+Sector: La Floresta
+Calle: Luis Cordero
+Referencia: Isabel La Catolica Y Av. 12 De Octubre
+Tipo de sitio: principal
+Plazas: 6
+LATITUD: -0.205061
+LONGITUD: -78.485212
+---
+ID: TAX-117
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Hotel Alameda Real
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Mariscal Sucre
+Sector: Mariscal Sucre
+Calle: Vicente Ramon Roca
+Referencia: Av. Rio Amazonas Y Calle Juan Leon Mera
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.204639
+LONGITUD: -78.495034
+---
+ID: TAX-118
+Operadora: Cooperativa De Automoviles San Luis
+Modalidad: convencional
+Administración zonal: La Mariscal
+Parroquia: Mariscal Sucre
+Sector: Mariscal Sucre
+Calle: N21 Jorge Washington
+Referencia: Av. 10 De Agosto Y E2 Pedro Valdivia
+Tipo de sitio: principal
+Plazas: 6
+LATITUD: -0.204672
+LONGITUD: -78.498567
+---
+ID: TAX-119
+Operadora: Cooperativa De Transporte Quito Taxis #35
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Mariscal Sucre
+Sector: Mariscal Sucre
+Calle: La Floresta
+Referencia: Gangotena E Isabel La Católica
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.204389
+LONGITUD: -78.482560
+---
+ID: TAX-120
+Operadora: Cooperativa En Taxis Ciudad Universitaria
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: San Juan
+Sector: Universidad Central
+Calle: Av. America
+Referencia: Marques De Varela Y Bolivia
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.203447
+LONGITUD: -78.502004
+---
+ID: TAX-121
+Operadora: Cooperativa De Transporte 6 De Diciembre
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Mariscal Sucre
+Sector: San Blas
+Calle: Cordero
+Referencia: 6 De Diciembre Y Leonidas Plaza
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.203141
+LONGITUD: -78.487189
+---
+ID: TAX-122
+Operadora: Cooperativa De Transportes De Taxi Universitaria Numero 22
+Modalidad: convencional
+Administración zonal: La Mariscal
+Parroquia: Belisario Quevedo
+Sector: Santa Clara De San Millan
+Calle: San Gregorio
+Referencia: Versalles Y Juan Murillo
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.202800
+LONGITUD: -78.499678
+---
+ID: TAX-123
+Operadora: Cooperativa De Transportes De Taxis Avenida Rio Amazonas 33
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Mariscal Sucre
+Sector: Mariscal Sucre
+Calle: Veintimilla
+Referencia: Avenida Amazonas Y Juan Leon Mera
+Tipo de sitio: principal
+Plazas: 2
+LATITUD: -0.202726
+LONGITUD: -78.493828
+---
+ID: TAX-124
+Operadora: Cooperativa De Transporte En Taxis Hotel Quito Numero 39
+Modalidad: convencional
+Administración zonal: La Mariscal
+Parroquia: Mariscal Sucre
+Sector: La Floresta
+Calle: 12 De Octubre
+Referencia: E 14 Av. Federico Gonzalo Suarez Y E13 Muros (Proyeccion)
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.202156
+LONGITUD: -78.480326
+---
+ID: TAX-125
+Operadora: Cooperativa De Transporte De Pasajeros En Taxis Turismo Amazonas Internacional
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: El Batán
+Calle: La Pradera
+Referencia: Entre Mariana De Jesus Y San Salvador
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.195847
+LONGITUD: -78.485620
+---
+ID: TAX-126
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Guapulo
+Modalidad: convencional
+Administración zonal: Manuela Saenz
+Parroquia: Itchimbia
+Sector: La Vicentina
+Calle: Alfonso Perrier
+Referencia: Lerida E Iberia
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.212982
+LONGITUD: -78.484270
+---
+ID: TAX-127
+Operadora: Cooperativa De Transporte En Taxis Texeira
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: Santa Clara
+Calle: Marchena
+Referencia: Versalles Y Ulloa
+Tipo de sitio: sucursal 1
+Plazas: 6
+LATITUD: -0.199578
+LONGITUD: -78.499207
+---
+ID: TAX-128
+Operadora: Cooperativa De Transportes De Taxis Avenida Rio Amazonas 33
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Mariscal Sucre
+Sector: La Colon
+Calle: Yanez Pinzon
+Referencia: La Niña Y Avenida Francisco De Orellana
+Tipo de sitio: sucursal 1
+Plazas: 2
+LATITUD: -0.199344
+LONGITUD: -78.485964
+---
+ID: TAX-129
+Operadora: Compañía De Transporte En Taxi "Fenixtaxi" S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Mariscal Sucre
+Sector: La Colón
+Calle: Santa María
+Referencia: R. Triana Y Av. Amazonas
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.199339
+LONGITUD: -78.490883
+---
+ID: TAX-130
+Operadora: Compañía De Taxis Flotelltrans S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: Ciudadela Universitaria
+Calle: Gato Sobral
+Referencia: Francisco Lizarazu Y Domingo Espinar
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.198220
+LONGITUD: -78.509686
+---
+ID: TAX-131
+Operadora: Nueva Imagen Nuvagen S.A.
+Modalidad: convencional
+Administración zonal: La Mariscal
+Parroquia: Mariscal Sucre
+Sector: Colon
+Calle: E7 Reina Victoria
+Referencia: N27 Av.Francisco De Orellana Y N26D La Niña
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.198385
+LONGITUD: -78.487594
+---
+ID: TAX-132
+Operadora: Cooperativa Taxis Colon
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: Universidad Central
+Calle: Gato Sobral
+Referencia: Gaspar De Carvajal Y Alejandro Valdez
+Tipo de sitio: sucursal 2
+Plazas: 3
+LATITUD: -0.197705
+LONGITUD: -78.502382
+---
+ID: TAX-133
+Operadora: Compañía De Taxis Convencional Atawaratax S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: La Gasca
+Calle: Gato Sobral
+Referencia: Jerónimo Leiton Y Mena De Valenzuela
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.197438
+LONGITUD: -78.505954
+---
+ID: TAX-134
+Operadora: Compañía De Taxis Cumbres Del Valle S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Mariscal Sucre
+Sector: La Colón
+Calle: Marieta De Veintimilla
+Referencia: Francisco De Orellana Y Javier Ascazubi
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.196946
+LONGITUD: -78.491980
+---
+ID: TAX-135
+Operadora: Cooperativa De Transporte 6 De Diciembre
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: El Batán
+Calle: La Pradera
+Referencia: Av. República Y Diego De Almagro
+Tipo de sitio: sucursal 1
+Plazas: 5
+LATITUD: -0.196662
+LONGITUD: -78.483926
+---
+ID: TAX-136
+Operadora: Cooperativa Taxis Colon
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: Santa Prisca
+Calle: Carvajal
+Referencia: Entre La Gasca Y Mosquera Narvaez
+Tipo de sitio: sucursal 1
+Plazas: 4
+LATITUD: -0.196231
+LONGITUD: -78.501803
+---
+ID: TAX-137
+Operadora: Cooperativa De Transporte Quito Taxis #35
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: Iñaquito
+Calle: Gonzalez Suarez
+Referencia: Bejarano Y Gonnesiat
+Tipo de sitio: sucursal 1
+Plazas: 2
+LATITUD: -0.194807
+LONGITUD: -78.477856
+---
+ID: TAX-138
+Operadora: Cooperativa De Transporte Diez
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: Santa Prisca
+Calle: Nuñez De Bonilla
+Referencia: Gaspar De Carvajal Y Valdez
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.194772
+LONGITUD: -78.501681
+---
+ID: TAX-139
+Operadora: Cooperativa Taxis Colon
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: Santa Prisca
+Calle: Las Casas
+Referencia: Entre Av. 10 De Agosto Y Toribio Montes
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.193692
+LONGITUD: -78.494389
+---
+ID: TAX-140
+Operadora: Compañía De Transportes Taxi Movil Taxmov Cia. Ltda
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: Batan Bajo
+Calle: Martin Carrion
+Referencia: Entre Av. De La Republica Y Alpallana
+Tipo de sitio: principal
+Plazas: 2
+LATITUD: -0.193502
+LONGITUD: -78.484861
+---
+ID: TAX-141
+Operadora: Cooperativa De Pasajeros En Taxis Ilustre Juan Montalvo
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: La Pradera
+Calle: Italia
+Referencia: Entre Eloy Alfaro Y Vancover
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.193218
+LONGITUD: -78.490993
+---
+ID: TAX-142
+Operadora: Compañía De Taxis Trans Primavera Primaveracity S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: Antonio Munive
+Calle: Antonio Munive
+Referencia: Rosario Y Juan Fernandez De Recalde
+Tipo de sitio: principal
+Plazas: 2
+LATITUD: -0.192940
+LONGITUD: -78.506568
+---
+ID: TAX-143
+Operadora: Cooperativa De Transporte Diez
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: Santa Prisca
+Calle: Humberto Albornoz
+Referencia: Ignacio Quezada Y Atacames
+Tipo de sitio: sucursal 1
+Plazas: 4
+LATITUD: -0.190469
+LONGITUD: -78.509045
+---
+ID: TAX-144
+Operadora: Compañía De Taxis Quito-City S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: Las Casas
+Calle: Diego Martín De Utreras
+Referencia: Selva Alegre Y José Valentí
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.190259
+LONGITUD: -78.502792
+---
+ID: TAX-145
+Operadora: Cooperativa De Transportes La Carolina
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: El Batán
+Calle: Mariana De Jesus
+Referencia: Amazonas Y Pasaje Potosi
+Tipo de sitio: sucursal 2
+Plazas: 2
+LATITUD: -0.190115
+LONGITUD: -78.487814
+---
+ID: TAX-146
+Operadora: Cooperativa De Transporte De Pasajeros En Taxis La Comuna
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: Las Casas
+Calle: Humberto Albornoz
+Referencia: Entre Ignacio De Quezada Y Antonio Herrera
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.190056
+LONGITUD: -78.509916
+---
+ID: TAX-147
+Operadora: Cooperativa De Transporte De Pasajeros En Taxis La Comuna
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: Pambachupa
+Calle: Humberto Albornoz
+Referencia: Entre Calle Antonio Herrera E Ignacio De Quezada
+Tipo de sitio: sucursal 1
+Plazas: 6
+LATITUD: -0.190040
+LONGITUD: -78.509939
+---
+ID: TAX-148
+Operadora: Cooperativa De Transporte En Taxis 30 De Agosto
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: Bellavista Alto
+Calle: Mariano Calvache
+Referencia: Entre E18B
+Tipo de sitio: sucursal 1
+Plazas: 2
+LATITUD: -0.189837
+LONGITUD: -78.470253
+---
+ID: TAX-149
+Operadora: Cooperativa Transportes Taxis Pambachupa
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: Las Casas
+Calle: Francisco Lizarazu
+Referencia: N26D Y Domingo Espinar
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.189725
+LONGITUD: -78.506813
+---
+ID: TAX-150
+Operadora: Cooperativa De Transportes La Carolina
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: El Batán
+Calle: Av. Republica
+Referencia: Av. Amazonas Y Eloy Alfaro
+Tipo de sitio: sucursal 3
+Plazas: 5
+LATITUD: -0.189360
+LONGITUD: -78.487007
+---
+ID: TAX-151
+Operadora: Cooperativa De Transportes La Carolina
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: El Batán
+Calle: Amazonas
+Referencia: Republica Y Mariana De Jesus
+Tipo de sitio: sucursal 1
+Plazas: 2
+LATITUD: -0.189197
+LONGITUD: -78.487810
+---
+ID: TAX-152
+Operadora: Cooperativa El Batan N37
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: El Batán
+Calle: Jose Carbo
+Referencia: Bosmediano Y Diego De Brieda
+Tipo de sitio: sucursal 1
+Plazas: 3
+LATITUD: -0.188896
+LONGITUD: -78.473910
+---
+ID: TAX-153
+Operadora: Compañía De Transporte Convencional Brisas De Cristal Bricristal S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: Santa Clara De San Millan
+Calle: Humberto Albornoz
+Referencia: Oe12 Y Oe12A
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.188392
+LONGITUD: -78.516480
+---
+ID: TAX-154
+Operadora: Cooperativa De Transportes La Carolina
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: El Batán
+Calle: Nueva Orleans
+Referencia: Av. 10 De Agosto E Inglaterra
+Tipo de sitio: principal
+Plazas: 6
+LATITUD: -0.188017
+LONGITUD: -78.491509
+---
+ID: TAX-155
+Operadora: Transportes Taxi Convencional Adriantax Quito S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: Mariana De Jesús
+Calle: Gaspar De Carvajal
+Referencia: San Gabriel Y Mariana De Jesús
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.187539
+LONGITUD: -78.498114
+---
+ID: TAX-156
+Operadora: Cooperativa De Transporte En Taxis 30 De Agosto
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: Bellavista
+Calle: Bosmediano
+Referencia: Entre 6 De Diciembre Y Giacomo Rocca
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.187368
+LONGITUD: -78.479421
+---
+ID: TAX-157
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Las Casas N 62
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: Santa Prisca
+Calle: Las Casas
+Referencia: Nieto Polo Y Julio Arellano
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.187288
+LONGITUD: -78.505491
+---
+ID: TAX-158
+Operadora: Cooperativa De Transporte En Taxis Hospital Metropolitano 76
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: La Granja
+Calle: San Gabriel
+Referencia: Arteta Y Calisto Y Calle Oe7B
+Tipo de sitio: sucursal 2
+Plazas: 3
+LATITUD: -0.185475
+LONGITUD: -78.503634
+---
+ID: TAX-159
+Operadora: Cooperativa De Transporte Belisario Quevedo No. 021
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Rumipamba
+Sector: Rumipamba
+Calle: Rumipamba
+Referencia: Atahualpa Y Ulloa
+Tipo de sitio: sucursal 1
+Plazas: 6
+LATITUD: -0.184642
+LONGITUD: -78.493008
+---
+ID: TAX-160
+Operadora: Cooperativa De Transporte En Taxis Hospital Metropolitano 76
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: La Granja
+Calle: Arteta Y Calisto
+Referencia: Av. Mariscal De Jesus Y Calle San Gabriel
+Tipo de sitio: principal
+Plazas: 6
+LATITUD: -0.184051
+LONGITUD: -78.504049
+---
+ID: TAX-161
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Las Casas N 62
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: Santa Prisca
+Calle: Abel Gallegos
+Referencia: Obispo Diaz De La Madrid Y Las Casas
+Tipo de sitio: sucursal 1
+Plazas: 4
+LATITUD: -0.183827
+LONGITUD: -78.510090
+---
+ID: TAX-162
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis José Peralta
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Rumipamba
+Sector: Rumipamba
+Calle: Rumipamba
+Referencia: Av. America Y Vasco De Contreras
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.183602
+LONGITUD: -78.495646
+---
+ID: TAX-163
+Operadora: Cooperativa De Transportes En Taxis Galaxia 158
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: El Batán
+Calle: República Del Salvador
+Referencia: Irlanda Y Portugal
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.183578
+LONGITUD: -78.480503
+---
+ID: TAX-164
+Operadora: Cooperativa De Transporte En Taxis Hospital Metropolitano 76
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Rumipamba
+Sector: La Granja
+Calle: Av. Mariana De Jesus
+Referencia: Arteta Y Calisto Y Calle B
+Tipo de sitio: sucursal 1
+Plazas: 2
+LATITUD: -0.183068
+LONGITUD: -78.503415
+---
+ID: TAX-165
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis La Granja
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: La Granja
+Calle: Juan Acevedo
+Referencia: Av. Mariscal Sucre Y Arteta Y Dias De La Madrid
+Tipo de sitio: sucursal 1
+Plazas: 5
+LATITUD: -0.182777
+LONGITUD: -78.505974
+---
+ID: TAX-166
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis La Granja
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: La Granja
+Calle: Av. Mariana De Jesus
+Referencia: Av. Mariscal Sucre Y Arteta Calisto
+Tipo de sitio: principal
+Plazas: 2
+LATITUD: -0.182532
+LONGITUD: -78.504212
+---
+ID: TAX-167
+Operadora: Cooperativa El Batan N37
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: El Batán
+Calle: Portugal
+Referencia: Av. 6 De Diciembre Y Republica De El Salvador
+Tipo de sitio: sucursal 3
+Plazas: 4
+LATITUD: -0.182114
+LONGITUD: -78.479094
+---
+ID: TAX-168
+Operadora: Cooperativa De Transporte Belisario Quevedo No. 021
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: La Carolina
+Calle: Jose Padilla
+Referencia: Iñaquito Y Nuñez De Vela
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.181796
+LONGITUD: -78.488640
+---
+ID: TAX-169
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis La Chorrera
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Rumipamba
+Sector: Ninguilla
+Calle: N32 ( Prolongacon De La Mariana De Jesus)
+Referencia: N32A Psje. Padre Calixto Miranda Y Av. Mariscal Antonio Jose De Sucre
+Tipo de sitio: principal
+Plazas: 6
+LATITUD: -0.181510
+LONGITUD: -78.507023
+---
+ID: TAX-170
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Francisco Cruz Miranda
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: La Carolina
+Calle: N35 Juan Pablo Saenz
+Referencia: Av. Amazonas Y E4 Juan Gonzalez
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.180568
+LONGITUD: -78.486676
+---
+ID: TAX-171
+Operadora: Cooperativa El Batan N37
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: El Batán
+Calle: Juan De Dios Martinez
+Referencia: Carlos J. Arosemena Y E. Salazar
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.179558
+LONGITUD: -78.473562
+---
+ID: TAX-172
+Operadora: Cooperativa De Transporte Belisario Quevedo No. 021
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Rumipamba
+Sector: San Gabriel
+Calle: Hernandez De Giron
+Referencia: Pedregal
+Tipo de sitio: sucursal 2
+Plazas: 3
+LATITUD: -0.179491
+LONGITUD: -78.496868
+---
+ID: TAX-173
+Operadora: Intercontinental S.A. Intertaxis
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Rumipamba
+Sector: Rumipamba
+Calle: Veracruz
+Referencia: Republica Y Fray Bedon
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.178614
+LONGITUD: -78.492100
+---
+ID: TAX-174
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Quito Norte
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: Estadio Atahualpa
+Calle: Manuel Maria Sanchez
+Referencia: Av.6 De Diciembre Y Calle E11 Javier Arauz
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.178399
+LONGITUD: -78.477564
+---
+ID: TAX-175
+Operadora: Cooperativa El Batan N37
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: El Batán
+Calle: Amazonas
+Referencia: Naciones Unidas Y Japon
+Tipo de sitio: sucursal 2
+Plazas: 6
+LATITUD: -0.178018
+LONGITUD: -78.485841
+---
+ID: TAX-176
+Operadora: Cooperativa De Transporte En Taxis San Francisco
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: La Carolina
+Calle: Corea
+Referencia: Amazonas Y Juan Gonzalez
+Tipo de sitio: principal
+Plazas: 6
+LATITUD: -0.177410
+LONGITUD: -78.486229
+---
+ID: TAX-177
+Operadora: Cooperativa De Transporte De Pasajeros En Taxis San Gabriel
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Rumipamba
+Sector: Granda Centeno
+Calle: Vasco De Contreras
+Referencia: Mañosca Y Luis Cadena
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.176231
+LONGITUD: -78.495324
+---
+ID: TAX-178
+Operadora: Cooperativa De Transporte De Pasajeros En Taxis San Gabriel
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Rumipamba
+Sector: Granda Centeno
+Calle: Francisco Cruz Miranda
+Referencia: Mañosca Y Pared Del Parque Arqueologico
+Tipo de sitio: sucursal 1
+Plazas: 1
+LATITUD: -0.175930
+LONGITUD: -78.497850
+---
+ID: TAX-179
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Grecia
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Jipijapa
+Sector: 6 De Diciembre
+Calle: Isla Pinzon
+Referencia: Tomas De Berlanga Y Pablo Claudel
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.165751
+LONGITUD: -78.476807
+---
+ID: TAX-180
+Operadora: Cooperativa De Transportes En Taxis Carapungo
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: Borja Yerovi
+Calle: N37B El Comercio
+Referencia: E9 El Vengador Y E10A La Razon
+Tipo de sitio: sucursal 1
+Plazas: 4
+LATITUD: -0.175735
+LONGITUD: -78.479670
+---
+ID: TAX-181
+Operadora: Cooperativa De Transporte Flota Alameda
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Rumipamba
+Sector: El Batán
+Calle: Veracruz
+Referencia: Naciones Unidas Y Galindes
+Tipo de sitio: sucursal 1
+Plazas: 3
+LATITUD: -0.175206
+LONGITUD: -78.491545
+---
+ID: TAX-182
+Operadora: Compañía Taxi Servicios Tax-Serv C.A
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Rumipamba
+Sector: Granda Centeno
+Calle: N38 Av. Juan Jose De Villalegua
+Referencia: Oe7 Francisco Cruz Miranda Y Oe8A
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.173272
+LONGITUD: -78.498819
+---
+ID: TAX-183
+Operadora: Cooperativa De Transportes Iñaquito Ltda
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: Iñaquito
+Calle: Juan Jose Villalengua
+Referencia: Iñaquito Y Av. 10 De Agosto
+Tipo de sitio: sucursal 1
+Plazas: 4
+LATITUD: -0.172596
+LONGITUD: -78.487151
+---
+ID: TAX-184
+Operadora: Cooperativa De Transportes Iñaquito Ltda
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Rumipamba
+Sector: Voz De Los Andes
+Calle: Juan Jose Villalengua
+Referencia: Veracruz Y Av. 10 De Agosto
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.172374
+LONGITUD: -78.489472
+---
+ID: TAX-185
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Quito Modelo
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: El Batán
+Calle: Gaspar De Villaroel
+Referencia: Cochapamba Y Manuel Guzman
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.171609
+LONGITUD: -78.471700
+---
+ID: TAX-186
+Operadora: Compañía Taxi Servicios Tax-Serv C.A
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Rumipamba
+Sector: Granda Centeno
+Calle: N39 Av. Antonio Granda Centeno
+Referencia: Oe4C Mariano Andrade Y Oe4D Domingo De Brieda
+Tipo de sitio: sucursal 2
+Plazas: 5
+LATITUD: -0.170508
+LONGITUD: -78.493689
+---
+ID: TAX-187
+Operadora: Compañía De Taxis Taxvip S.A
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Jipijapa
+Sector: 6 De Diciembre
+Calle: Paris
+Referencia: Gaspar De Villaroel Y De Los Granados
+Tipo de sitio: principal
+Plazas: 2
+LATITUD: -0.170406
+LONGITUD: -78.477890
+---
+ID: TAX-188
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Mira Valle
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Rumipamba
+Sector: Santa Prisca
+Calle: Voz Andes
+Referencia: Av. America Y Juan Diguja
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.169724
+LONGITUD: -78.488387
+---
+ID: TAX-189
+Operadora: Compañía Turistrans Transportes Y Servicios Cia Ltda
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Jipijapa
+Sector: El Batán
+Calle: Hiedras
+Referencia: Entre De Los Granados Y Polanco
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.168595
+LONGITUD: -78.474979
+---
+ID: TAX-190
+Operadora: Cooperativa De Transporte La Merced
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Jipijapa
+Sector: El Batán
+Calle: Isla Floreana
+Referencia: Av. Amazonas E Isla San Cristobal
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.167157
+LONGITUD: -78.483642
+---
+ID: TAX-191
+Operadora: Cooperativa De Transporte En Taxis Hotel Savoy International
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Jipijapa
+Sector: El Inca
+Calle: Los Granados
+Referencia: Isla Marchena Y Eloy Alfaro
+Tipo de sitio: sucursal 1
+Plazas: 4
+LATITUD: -0.166646
+LONGITUD: -78.470187
+---
+ID: TAX-192
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Vista Real
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Rumipamba
+Sector: Santa Prisca
+Calle: Pedro Rodeña
+Referencia: Charles Darwin E Hidalgo De Pinto
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.166321
+LONGITUD: -78.491598
+---
+ID: TAX-193
+Operadora: Compañía De Transportes En Taxis Convencional Airportaxi S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Jipijapa
+Sector: Jipijapa
+Calle: Isla Seymour
+Referencia: Tomás De Berlanga E Isla Floreana
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.165541
+LONGITUD: -78.479765
+---
+ID: TAX-194
+Operadora: Cooperativa De Transporte En Taxis Hotel Savoy International
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Jipijapa
+Sector: Gabriel Marina
+Calle: De Los Naranjos
+Referencia: De Los Granados Y De Las Azucenas
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.165533
+LONGITUD: -78.467436
+---
+ID: TAX-195
+Operadora: Cooperativa De Transportes En Taxis El Pacifico
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Jipijapa
+Sector: El Batán
+Calle: Río Coca
+Referencia: De Los Rosales Y Los Laureles
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.164086
+LONGITUD: -78.471172
+---
+ID: TAX-196
+Operadora: Cooperativa De Transportes En Taxis El Pacifico
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Jipijapa
+Sector: El Batán
+Calle: Río Coca
+Referencia: De Las Hiedras Y De Los Colimes
+Tipo de sitio: sucursal 1
+Plazas: 2
+LATITUD: -0.163750
+LONGITUD: -78.473018
+---
+ID: TAX-197
+Operadora: Compañía Servicios De Transporte En Taxis Ciudad Metropolitana Transquime S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Jipijapa
+Sector: La Y
+Calle: Río Cofanes
+Referencia: 10 De Agosto Y Bartolomé De Segovia
+Tipo de sitio: sucursal 1
+Plazas: 3
+LATITUD: -0.162414
+LONGITUD: -78.485260
+---
+ID: TAX-198
+Operadora: Cooperativa De Transportes En Taxis 28 De Agosto
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Jipijapa
+Sector: El Inca
+Calle: De Las Palmeras
+Referencia: De Los Tulipanes Y De Los Viñedos
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.161905
+LONGITUD: -78.473831
+---
+ID: TAX-199
+Operadora: Compañía De Transporte En Taxi Calderon & Calderon Companytour S.A
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Rumipamba
+Sector: Life
+Calle: Juan Galarza
+Referencia: Av. De La Prensa Y Av. Brasil
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.161577
+LONGITUD: -78.489749
+---
+ID: TAX-200
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Complejo Comercial Inmoquito
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Rumipamba
+Sector: Quito Tenis
+Calle: Av. Del Parque
+Referencia: Oe8 Y Alonso De Torres
+Tipo de sitio: sucursal 1
+Plazas: 3
+LATITUD: -0.161135
+LONGITUD: -78.499390
+---
+ID: TAX-201
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Complejo Comercial Inmoquito
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Rumipamba
+Sector: Quito Tenis
+Calle: Av. Del Parque
+Referencia: Oe8 Y Alonso De Torres
+Tipo de sitio: principal
+Plazas: 6
+LATITUD: -0.160922
+LONGITUD: -78.498759
+---
+ID: TAX-202
+Operadora: Cooperativa De Transportes En Taxis 28 De Agosto
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Jipijapa
+Sector: El Inca
+Calle: De Los Tulipanes
+Referencia: Las Palmeras
+Tipo de sitio: sucursal 1
+Plazas: 4
+LATITUD: -0.160278
+LONGITUD: -78.473343
+---
+ID: TAX-203
+Operadora: Cooperativa De Transporte De Pasajeros En Taxis Rio Coca
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Jipijapa
+Sector: El Batán
+Calle: De Las Higueras
+Referencia: Av. Gral. Eloy Alfaro Y De Las Buganvillas
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.160078
+LONGITUD: -78.465924
+---
+ID: TAX-204
+Operadora: Cooperativa De Transportes En Taxis Matovelle
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Jipijapa
+Sector: San Isidro Del Inca
+Calle: De Las Alondras
+Referencia: Julio Arellano Y De Las Ilusiones
+Tipo de sitio: principal
+Plazas: 2
+LATITUD: -0.158829
+LONGITUD: -78.461312
+---
+ID: TAX-205
+Operadora: Ciudadela De La Fae
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: La Concepcion
+Sector: Pedro Claver
+Calle: Emperador Carlos V
+Referencia: Julio Larrea Y Riobamba
+Tipo de sitio: sucursal 1
+Plazas: 2
+LATITUD: -0.136882
+LONGITUD: -78.499038
+---
+ID: TAX-206
+Operadora: Compañía De Taxis Servicegolden S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Rumipamba
+Sector: Unión Nacional
+Calle: Marco Jofre
+Referencia: Mariano Turre Y Av. Mariscal Sucre
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.156061
+LONGITUD: -78.495090
+---
+ID: TAX-207
+Operadora: Cooperativa De Transportes En Taxis Matovelle
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Jipijapa
+Sector: Monteserrin
+Calle: Gral. Duma
+Referencia: De Las Malvas Y De Las Amapolas
+Tipo de sitio: sucursal 1
+Plazas: 3
+LATITUD: -0.155836
+LONGITUD: -78.462204
+---
+ID: TAX-208
+Operadora: Cooperativa De Transporte De Pasajeros En Taxis Cinco Estrellas
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Cochapamba
+Sector: La Concepcion
+Calle: Francisco Montalvo
+Referencia: Entre Bella Aurora
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.154979
+LONGITUD: -78.503735
+---
+ID: TAX-209
+Operadora: Compañía De Taxis Expreszambiza S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Jipijapa
+Sector: San José Del Inca
+Calle: De Las Brevas
+Referencia: Av. El Inca Y E9A
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.154659
+LONGITUD: -78.475900
+---
+ID: TAX-210
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis El Labrador
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Concepcion
+Sector: Aviación Civil
+Calle: Oyacachi
+Referencia: Av. Amazonas Y Av. La Prensa
+Tipo de sitio: sucursal 1
+Plazas: 3
+LATITUD: -0.154588
+LONGITUD: -78.488056
+---
+ID: TAX-211
+Operadora: Cooperativa De Taxis Dammer No. 63
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: El Inca
+Calle: De Los Madroños
+Referencia: Tixan Y Cesar Sandino
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.153468
+LONGITUD: -78.470966
+---
+ID: TAX-212
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis El Labrador
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: Las Acacias
+Calle: Isaac Albéniz
+Referencia: Enesco Y Mozart
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.153012
+LONGITUD: -78.481296
+---
+ID: TAX-213
+Operadora: Mundo Rodante
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Concepcion
+Sector: La Concepcion
+Calle: Cap. Agustin Zambrano
+Referencia: Tomas Chariove Y Surries
+Tipo de sitio: principal
+Plazas: 6
+LATITUD: -0.151668
+LONGITUD: -78.495625
+---
+ID: TAX-214
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Jose Marti
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Concepcion
+Sector: La Concepcion
+Calle: Cap. Francisco Oliva
+Referencia: Av. La Prensa Y Edmundo Chiriboga
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.150780
+LONGITUD: -78.490288
+---
+ID: TAX-215
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Jose Marti
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Concepcion
+Sector: La Concepción
+Calle: Pedro Traversari
+Referencia: Pedro Traversari Y Av. De La Prensa
+Tipo de sitio: sucursal 1
+Plazas: 5
+LATITUD: -0.150135
+LONGITUD: -78.490431
+---
+ID: TAX-216
+Operadora: Cooperativa De Taxis Julio Jaramillo
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: La Luz
+Calle: Cap. Rafael Ramos
+Referencia: A Donoso Y Fco Guarderas
+Tipo de sitio: sucursal 1
+Plazas: 4
+LATITUD: -0.150091
+LONGITUD: -78.482924
+---
+ID: TAX-217
+Operadora: Cooperativa De Taxis Julio Jaramillo
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: La Luz
+Calle: Cap. Rafael Ramos
+Referencia: Diogenes Paredes Y Jacinto Jijón Y Caamaño
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.149146
+LONGITUD: -78.479876
+---
+ID: TAX-218
+Operadora: Compañía De Taxis Expreszambiza S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Zambiza
+Sector: Zambiza Central
+Calle: Quito
+Referencia: Mejía Y Esmeraldas
+Tipo de sitio: sucursal 1
+Plazas: 4
+LATITUD: -0.148935
+LONGITUD: -78.443442
+---
+ID: TAX-219
+Operadora: Cooperativa De Tranporte De Pasajeros En Taxis Colinas Del Inca
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: San Isidro del Inca
+Sector: Union Y Pogreso
+Calle: De Las Fucsias
+Referencia: E14 De Los Nogales Y E13C Las Algas
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.148529
+LONGITUD: -78.467370
+---
+ID: TAX-220
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Tres De Octubre
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: El Inca
+Calle: Joaquin Sumaita
+Referencia: Dammer
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.148552
+LONGITUD: -78.474223
+---
+ID: TAX-221
+Operadora: Compañía De Transporte En Taxis Convencional Taxcampiña S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: La Luz
+Calle: Gonzalo Zaldumbide
+Referencia: Aparicio Rivadeneira Y Rafael Ramos
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.147453
+LONGITUD: -78.477530
+---
+ID: TAX-222
+Operadora: Cooperativa De Transporte De Pasajeros En Taxis Aeropuerto Mariscal Sucre
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Concepcion
+Sector: Parque Bicentenario
+Calle: Oe3H
+Referencia: Amazonas Y N50B
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.145493
+LONGITUD: -78.490545
+---
+ID: TAX-223
+Operadora: Compañía Radio Taxi Modultax S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: Dammer 2
+Calle: N49D De Las Cucardas
+Referencia: Av. 6 De Diciembre Y E8 El Morlan
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.146205
+LONGITUD: -78.475194
+---
+ID: TAX-224
+Operadora: Compañía De Taxis Balconesdepichincha
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Concepcion
+Sector: Omnibus Urbano
+Calle: Záparos
+Referencia: Fernando Dávalos Y Homero Salas
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.146143
+LONGITUD: -78.498165
+---
+ID: TAX-225
+Operadora: Cooperativa De Transporte En Taxi La Florida
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Concepcion
+Sector: La Concepcion
+Calle: Jaime Chiriboga
+Referencia: Homero Salas Y Cristibal Sandoval
+Tipo de sitio: sucursal 1
+Plazas: 3
+LATITUD: -0.145896
+LONGITUD: -78.492380
+---
+ID: TAX-226
+Operadora: Cooperativa De Taxis Carcelen
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: La Concepción
+Calle: Gral. Anda Aguirre
+Referencia: Machala Y Nicolas Cabeza
+Tipo de sitio: principal
+Plazas: 8
+LATITUD: -0.131241
+LONGITUD: -78.498216
+---
+ID: TAX-227
+Operadora: Cooperativa De Transporte De Pasajeros En Taxis Super Taxi Centro Comercial Aeropuerto
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Concepcion
+Sector: La Concepcion
+Calle: Fernando Davalos
+Referencia: Entre La Prensa Y Jaime Chiriboga
+Tipo de sitio: principal
+Plazas: 2
+LATITUD: -0.144631
+LONGITUD: -78.492168
+---
+ID: TAX-228
+Operadora: Operadores De Transporte Y Turismo De Taxis Opetrans S.A
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Cochapamba
+Sector: La Concepcion
+Calle: Antonio Roman
+Referencia: Entre Av. Mariscal Sucre E Ignacio Asin
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.144561
+LONGITUD: -78.500272
+---
+ID: TAX-229
+Operadora: Cooperativa De Transporte En Taxi La Florida
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Concepcion
+Sector: La Concepcion
+Calle: Manuel Serrano
+Referencia: Subteniente Fernando Davalos Y Juan De Dios Haro ( Proyeccion De Via)
+Tipo de sitio: principal
+Plazas: 6
+LATITUD: -0.143975
+LONGITUD: -78.494549
+---
+ID: TAX-230
+Operadora: Cooperativa De Transportes En Taxis El Tiempo
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: La Victoria
+Calle: José Rafael Bustamante
+Referencia: Jacinto Jijon Y Robeto Páez
+Tipo de sitio: principal
+Plazas: 6
+LATITUD: -0.143971
+LONGITUD: -78.479944
+---
+ID: TAX-231
+Operadora: Compañía Taxi Servicios Tax-Serv C.A
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: Plan La Victoria
+Calle: N52 Av. De Los Algarrobos
+Referencia: E6C Gonzalo Zaldumbide Y E4A Juan Vaca
+Tipo de sitio: sucursal 1
+Plazas: 4
+LATITUD: -0.142227
+LONGITUD: -78.478018
+---
+ID: TAX-232
+Operadora: Cooperativa De Taxis Bakker Ii
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: Cofavi
+Calle: Fray Leonardo Murial
+Referencia: Av. Galo Plaza Lasso E Ignacio Valdiviezo
+Tipo de sitio: principal
+Plazas: 2
+LATITUD: -0.131044
+LONGITUD: -78.481716
+---
+ID: TAX-233
+Operadora: Compañía De Taxis Servicegolden S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Cochapamba
+Sector: Ana María Bajo
+Calle: Gonzalo Valdiviezo
+Referencia: Mariscal Sucre E Ignacio Asín
+Tipo de sitio: sucursal 1
+Plazas: 6
+LATITUD: -0.141432
+LONGITUD: -78.501066
+---
+ID: TAX-234
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis El Prado
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Concepcion
+Sector: Andalucia
+Calle: N54 Luis Gonzalo Gallo
+Referencia: Av. Prensa
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.140307
+LONGITUD: -78.493036
+---
+ID: TAX-235
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis California
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: El Inca
+Calle: José Barreiro
+Referencia: 6 De Diciembre
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.140216
+LONGITUD: -78.473704
+---
+ID: TAX-236
+Operadora: Transporte En Taxi Atucloma Del Noroccidente Catsukidemoncayo S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Concepcion
+Sector: Felix Rivadeneira
+Calle: Jorge Piedra
+Referencia: Gonzalo Gallo Y Av. Mariscal Sucre
+Tipo de sitio: principal
+Plazas: 2
+LATITUD: -0.140024
+LONGITUD: -78.500144
+---
+ID: TAX-237
+Operadora: Cooperativa De Taxis Republica De Argentina
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Cochapamba
+Sector: La Pulida
+Calle: Virgilio Corral
+Referencia: Entre Jorge Piedra Y N55
+Tipo de sitio: sucursal 1
+Plazas: 2
+LATITUD: -0.139184
+LONGITUD: -78.505829
+---
+ID: TAX-238
+Operadora: Cooperativa De Taxis Republica De Argentina
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Cochapamba
+Sector: El Pedregal
+Calle: Jose Sanchez
+Referencia: Entre Av. Mariscal Sucre
+Tipo de sitio: principal
+Plazas: 6
+LATITUD: -0.138900
+LONGITUD: -78.501628
+---
+ID: TAX-239
+Operadora: Cooperativa De Transporte Automoviles Floresta No. 016
+Modalidad: convencional
+Administración zonal: La Mariscal
+Parroquia: Mariscal Sucre
+Sector: La Floresta
+Calle: Alfredo Mena Caamaño
+Referencia: Isabel La Catolica Y Andalucia
+Tipo de sitio: sucursal 1
+Plazas: 2
+LATITUD: -0.208705
+LONGITUD: -78.488681
+---
+ID: TAX-240
+Operadora: Cooperativa En Taxis Heroico Simón Bolívar
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: San Isidro del Inca
+Sector: El Inca
+Calle: De Las Avigiras
+Referencia: Entre De Los Guayacanes Y De Las Mentas
+Tipo de sitio: sucursal 1
+Plazas: 2
+LATITUD: -0.137099
+LONGITUD: -78.465793
+---
+ID: TAX-241
+Operadora: Cooperativa De Transporte De Taxis Servicio Social Fuerza Terrstre
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Concepcion
+Sector: La Concepción
+Calle: Emperador Carlos V
+Referencia: Av. La Prensa Y Machala
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.136214
+LONGITUD: -78.495241
+---
+ID: TAX-242
+Operadora: Cooperativa De Transporte En Taxis Heroico Simon Bolivar
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: San Isidro del Inca
+Sector: Hospital De Solca
+Calle: De Los Pinos
+Referencia: Entre Eloy Alfaro Y De Los Guayacanes
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.135995
+LONGITUD: -78.469727
+---
+ID: TAX-243
+Operadora: Cooperativa De Taxis Bakker Ii
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: Cofavi
+Calle: Cap. Alfonzo Yepez
+Referencia: Real Audiencia Y Miguel Zambrano
+Tipo de sitio: sucursal 1
+Plazas: 3
+LATITUD: -0.135486
+LONGITUD: -78.486749
+---
+ID: TAX-244
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Radio Taxi
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: El Inca
+Calle: Nicolas Urquiola
+Referencia: Julio Teodoro Salem Y Pedro Cornelio
+Tipo de sitio: sucursal 2
+Plazas: 2
+LATITUD: -0.135480
+LONGITUD: -78.480222
+---
+ID: TAX-245
+Operadora: Cooperativa De Transportes En Taxis San Carlos
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Concepcion
+Sector: San Carlos
+Calle: Fernandez Salvador
+Referencia: Mariscal Sucre Y Pedro De Alvarado
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.133671
+LONGITUD: -78.500941
+---
+ID: TAX-246
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Radio Taxi
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: El Inca
+Calle: Leonardo Murialdo
+Referencia: Av. 6 De Diciembre Y Bustamante
+Tipo de sitio: sucursal 1
+Plazas: 3
+LATITUD: -0.131191
+LONGITUD: -78.476342
+---
+ID: TAX-247
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Radio Taxi
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: El Inca
+Calle: Leonardo Murialdo
+Referencia: Teodoro Salem Y Servellon Urbina
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.131190
+LONGITUD: -78.480074
+---
+ID: TAX-248
+Operadora: Compañía De Taxis Convencionales Carmen Alto Y Bajo Carmentaxi S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: San Isidro del Inca
+Sector: Quintana
+Calle: N53E
+Referencia: San Miguel De Anagaes Y Es2
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.130823
+LONGITUD: -78.458289
+---
+ID: TAX-249
+Operadora: Compañía De Taxis Convencional Metrotax-Nnuu S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: Rumiñahui
+Calle: Fray Murialdo
+Referencia: Av. Real Audiencia
+Tipo de sitio: principal
+Plazas: 2
+LATITUD: -0.130741
+LONGITUD: -78.487607
+---
+ID: TAX-250
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis Comité Del Pueblo
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: San Isidro del Inca
+Sector: La Victoria
+Calle: N59 Av. Juan Molineros
+Referencia: E12 De Los Floripondios Y E11 De Los Nardos
+Tipo de sitio: sucursal 1
+Plazas: 3
+LATITUD: -0.128456
+LONGITUD: -78.469892
+---
+ID: TAX-251
+Operadora: Megatapxi S.A
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: San Isidro del Inca
+Sector: La Victoria
+Calle: Agustín Yerovi
+Referencia: N58C Y N59
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.127581
+LONGITUD: -78.464610
+---
+ID: TAX-252
+Operadora: Compañía De Taxis Trans-Sabanilla S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: Lucía Albán
+Calle: Santa Lucía
+Referencia: Av. Galo Plaza Lasso Y Av. 6 De Diciembre
+Tipo de sitio: principal
+Plazas: 4
+LATITUD: -0.126327
+LONGITUD: -78.480475
+---
+ID: TAX-253
+Operadora: Compañía De Transporte De Pasajeros En Taxi Convencional La Castellana Discoverydriver S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: Lucía Albán
+Calle: Sabanilla
+Referencia: Av. 6 De Diciembre Y De Las Acacias
+Tipo de sitio: principal
+Plazas: 6
+LATITUD: -0.124489
+LONGITUD: -78.478864
+---
+ID: TAX-254
+Operadora: Compañía De Taxis Conencionales Camino A Nono Nonotaxis S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: Los Tulipanes
+Calle: Sebastián Buara
+Referencia: N60B Y Av. Del Maestro
+Tipo de sitio: principal
+Plazas: 5
+LATITUD: -0.124280
+LONGITUD: -78.488069
+---
+ID: TAX-255
+Operadora: Cooperativa De Transporte En Taxis Real Audiencia De Quito
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Cochapamba
+Sector: El Provenir
+Calle: D
+Referencia: Flavio Alfaro Y Calle I
+Tipo de sitio: principal
+Plazas: 2
+LATITUD: -0.124169
+LONGITUD: -78.504144
+---
+ID: TAX-256
+Operadora: Compañía Servitax-Condado S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Concepcion
+Sector: S. Pedro Claveri
+Calle: Luis Robalino
+Referencia: Entre Julio Larrea Y Av. Machala
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.134373
+LONGITUD: -78.497973
+---
+ID: TAX-257
+Operadora: Cooperativa De Taxis Santa Clara 19
+Modalidad: convencional
+Administración zonal: La Mariscal
+Parroquia: Mariscal Sucre
+Sector: Mariscal Sucre
+Calle: Ulpiano Paez
+Referencia: Ramirez Davalos Y Veintimilla
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.202024
+LONGITUD: -78.496040
+---
+ID: TAX-258
+Operadora: Compañia De Taxis Trans Sabanilla S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Kennedy
+Sector: Santa Lucia Alta
+Calle: De Los Helechos
+Referencia: Santa Lucía Y Daniel Comboni
+Tipo de sitio: sucursal 1
+Plazas: 5
+LATITUD: -0.126316
+LONGITUD: -78.474177
+---
+ID: TAX-259
+Operadora: Compañia De Transporte En Taxis Taxi Express-24-7 S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: San Isidro de Inca
+Sector: Ntr. Madre Merced
+Calle: De Los Anturios
+Referencia: De Los Trigales Y De Las Clavelinas
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.132983
+LONGITUD: -78.464460
+---
+ID: TAX-260
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis 8 De Septiembre
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: Ciudadela Universitaria
+Calle: Bolivia
+Referencia: Estorgio Salgado Y Av. Universitaria
+Tipo de sitio: sucursal 1
+Plazas: 3
+LATITUD: -0.201803
+LONGITUD: -78.507506
+---
+ID: TAX-261
+Operadora: Cooperativa De Transportes De Pasajeros En Taxis California
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Comite del Pueblo
+Sector: Collaloma 9 De Junio
+Calle: Juncal
+Referencia: Jose Amesaba Y Manuel Ambrosi
+Tipo de sitio: sucursal 1
+Plazas: 3
+LATITUD: -0.119460
+LONGITUD: -78.477909
+---
+ID: TAX-262
+Operadora: Compañía De Taxis Plazafoch S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: Las Casas Bajo
+Calle: Garcia De Leon
+Referencia: America Y Ruiz De Castilla
+Tipo de sitio: principal
+Plazas: 2
+LATITUD: -0.194226
+LONGITUD: -78.498944
+---
+ID: TAX-263
+Operadora: Cooperativa De Transporte En Taxis Mejia Lequerica
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: La Gasca
+Calle: Domingo Espinar
+Referencia: Av. La Gasca Y Diego Zorilla
+Tipo de sitio: sucursal 1
+Plazas: 2
+LATITUD: -0.195307
+LONGITUD: -78.508730
+---
+ID: TAX-264
+Operadora: Compañia De Taxis Tutaxi Q
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: Gonzales Suarez
+Calle: Gonzales Suarez
+Referencia: San Ignacio Y Noboa Camaño
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.199381
+LONGITUD: -78.479610
+---
+ID: TAX-265
+Operadora: Compañia De Taxis Tutaxiq S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Belisario Quevedo
+Sector: La Granja
+Calle: San Gabriel
+Referencia: Arias De Ugarte Y Alava
+Tipo de sitio: sucursal 1
+Plazas: 2
+LATITUD: -0.186827
+LONGITUD: -78.500725
+---
+ID: TAX-266
+Operadora: Cooperativa De Transporte De Pasajeros En Taxis Comisariatos Fae
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Concepcion
+Sector: La Concepcion
+Calle: Teniente Gonzalo Gallo
+Referencia: Entre La Av. La Prensa
+Tipo de sitio: principal
+Plazas: 3
+LATITUD: -0.140312
+LONGITUD: -78.493084
+---
+ID: TAX-267
+Operadora: Taxifenix Online S.A.
+Modalidad: convencional
+Administración zonal: Eugenio Espejo
+Parroquia: Iñaquito
+Sector: Benalcazar
+Calle: Suecia
+Referencia: Finlandia Y Av. De Los Shiris
+Tipo de sitio: principal
+Plazas: 2
+LATITUD: -0.179587
+LONGITUD: -78.480780
+---
