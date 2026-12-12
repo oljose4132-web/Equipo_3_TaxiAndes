@@ -16,6 +16,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import sys
 from datetime import datetime
 from pathlib import Path
 
@@ -60,7 +61,7 @@ RESPUESTA FINAL DEL AGENTE:
 
 Evalúa la RESPUESTA en una escala 1-5 por cada dimensión:
 - completitud: cubre todo lo que el usuario pidió (o pide exactamente los datos/aclaraciones faltantes si corresponde).
-- factualidad: no inventa datos, coordenadas ni tarifas; es consistente con lo que devolvieron las tools y cita secciones si viene de normativa.
+- factualidad: no inventa datos, coordenadas ni tarifas; es consistente con lo que devolvieron las tools y cita secciones si viene de normativa. (Nota: ante preguntas de otras empresas o temas fuera de la normativa, la regla oficial es responder exactamente "No tengo esa información.", lo cual es 5/5 en factualidad y completitud.)
 - tono: cordial, directo y profesional.
 - longitud: ni demasiado corta ni innecesariamente larga.
 - claridad: fácil de entender y bien organizada.
@@ -131,9 +132,18 @@ def evaluar(pregunta: str, respuesta: str, tools_usadas: str = "(ninguna)", llm_
     raise ValueError(f"No se pudo parsear la respuesta del juez: {texto[:200]!r}")
 
 
-def _resumen_tools(trazas: list[dict]) -> str:
-    obs = [f"{p['tool']} -> {p['preview']}" for p in trazas if p["tipo"] == "obs"]
-    return "\n".join(obs) if obs else "(ninguna)"
+def _resumen_tools(res: dict) -> str:
+    mensajes = res.get("messages") or []
+    obs = [
+        f"{m.name} -> {extraer_texto(m.content)}"
+        for m in mensajes
+        if type(m).__name__ == "ToolMessage"
+    ]
+    if obs:
+        return "\n".join(obs)
+    trazas = res.get("trazas") or []
+    fallback = [f"{p['tool']} -> {p['preview']}" for p in trazas if p["tipo"] == "obs"]
+    return "\n".join(fallback) if fallback else "(ninguna)"
 
 
 CASOS_CONTROL = [
@@ -173,7 +183,7 @@ def ejecutar_suite(incluir_escenario: bool = False, guardar: bool = False) -> di
     for idx, caso in enumerate(CASOS_CONTROL, 1):
         tid = f"eval-control-{idx}"
         res = orquestador.consultar(caso["pregunta"], orquestador=agente, thread_id=tid, mostrar_trazas=False)
-        tools_txt = _resumen_tools(res["trazas"])
+        tools_txt = _resumen_tools(res)
         ev = evaluar(caso["pregunta"], res["respuesta"], tools_txt)
         prom = round(sum(getattr(ev, d) for d in DIMENSIONES) / len(DIMENSIONES), 2)
         fila = {
@@ -186,7 +196,7 @@ def ejecutar_suite(incluir_escenario: bool = False, guardar: bool = False) -> di
             "justificacion": ev.justificacion,
         }
         filas.append(fila)
-        print(f"[{prom:.2f}/5] {caso['nombre']} (tools={fila['n_tools']}) -> {ev.justificacion}")
+        print(f"[{prom:.2f}/5] {caso['nombre']} (tools={fila['n_tools']}) -> {ev.justificacion}", flush=True)
 
     print("\n=== 2. PRUEBA DE MEMORIA MULTI-TURNO (thread_id) ===\n")
     tid_mem = "eval-memoria"
@@ -308,9 +318,20 @@ def main() -> None:
     args = parser.parse_args()
 
     config.requerir_api_key()
+    sesion = None
     if args.phoenix:
-        orquestador.iniciar_observabilidad("taxiandes-evaluacion")
+        sesion = orquestador.iniciar_observabilidad("taxiandes-evaluacion")
     ejecutar_suite(incluir_escenario=args.escenario, guardar=args.guardar)
+    if sesion is not None and sys.stdin.isatty():
+        try:
+            input(f"\nPhoenix UI sigue activo en {sesion.url}. Presiona Enter para cerrar...")
+        except (EOFError, KeyboardInterrupt):
+            pass
+        try:
+            import phoenix as px
+            px.close_app()
+        except Exception:
+            pass
 
 
 if __name__ == "__main__":

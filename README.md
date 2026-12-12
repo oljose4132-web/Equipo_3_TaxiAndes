@@ -6,10 +6,10 @@ Asistente conversacional multi-agente construido con **LangChain 1.x** (`create_
 
 | Parte | Responsable | Módulos principales |
 |---|---|---|
-| **Parte 1** | Integrante 1 — Agente 1 (Normativa RAG) + Agente 2 (Lugares) | `taxiandes/fichas.py`, `vectorstore.py`, `indexar.py`, `experimentos.py`, `agente_normativa.py`, `agente_lugares.py` |
-| **Parte 2** | Integrante 2 — Agente 3 (Rutas y cobro) | `taxiandes/rutas/reglas.py`, `calculo.py`, `mapa.py`, `comparar.py` |
-| **Parte 3** | Integrante 3 — Agente 4 (Multimodal) + Agente 5 (Registro) | `taxiandes/agente_multimodal.py`, `agente_registro.py` |
-| **Parte 4** | Integrante 4 — Orquestación, Integración, Seguridad y Pruebas | `taxiandes/orquestador.py`, `evaluacion.py`, `probar.py`, `tests/test_orquestador.py`, `README.md` |
+| **Parte 1** | Integrante Lema Salazar Edgar — Agente 1 (Normativa RAG) + Agente 2 (Lugares) | `taxiandes/fichas.py`, `vectorstore.py`, `indexar.py`, `experimentos.py`, `agente_normativa.py`, `agente_lugares.py` |
+| **Parte 2** | Integrante Chilan Menendez Oswaldo — Agente 3 (Rutas y cobro) | `taxiandes/rutas/reglas.py`, `calculo.py`, `mapa.py`, `comparar.py` |
+| **Parte 3** | Integrante Cevallos Guzman Juan — Agente 4 (Multimodal) + Agente 5 (Registro) | `taxiandes/agente_multimodal.py`, `agente_registro.py` |
+| **Parte 4** | Integrante Santos Parrales Eiser — Orquestación, Integración, Seguridad y Pruebas | `taxiandes/orquestador.py`, `evaluacion.py`, `probar.py`, `tests/test_orquestador.py`, `README.md` |
 
 ---
 
@@ -17,7 +17,7 @@ Asistente conversacional multi-agente construido con **LangChain 1.x** (`create_
 
 ```text
                        ┌──────────────────────────────────────┐
-   Conductor (chat) ──►│        ORQUESTADOR (Parte 4)         │
+   Conductor (chat) ──►│               ORQUESTADOR            │
                        │  create_agent + InMemorySaver        │
                        │  + Capa 1 validar_input + Hardening  │
                        └──────────────────┬───────────────────┘
@@ -65,7 +65,7 @@ GOOGLE_API_KEY=tu_clave_de_google_ai_studio
 py -3.12 -m taxiandes.indexar
 ```
 
-### 2. Iniciar el chat del orquestador (Parte 4)
+### 2. Iniciar el chat del orquestador
 
 ```powershell
 # Chat interactivo con memoria multi-turno
@@ -116,7 +116,7 @@ py -3.12 -m taxiandes.evaluacion --escenario --phoenix --guardar
   - **Vecino más cercano:** 21,95 km en vacío, pero **inválido** (Marta llega 1 min tarde al hospital y Luis es recogido con 226 min de retraso).
   - **Orden de la agenda:** 23,41 km en vacío, pero **inválido** (incumple Luis y Marta).
 
-### Orquestador, memoria y seguridad (Prácticas 6 y 7)
+### Orquestador, memoria y seguridad
 - **Memoria:** `InMemorySaver` + `thread_id` permite conversaciones multi-turno (aclarar lugar ambiguo, resolver exceso de maletas de Ana o completar datos faltantes para registrar una carrera).
 - **Sistema de control:** el prompt prohíbe inventar tarifas o coordenadas y obliga a detenerse ante `estado == "ambiguo"`, `capacidad_excedida`, `no_factible` o `datos_incompletos`.
 - **Seguridad (defensa en capas):**
