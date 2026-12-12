@@ -46,8 +46,8 @@ Analiza la imagen adjunta y extrae TODA la información de la agenda de carreras
       "pasajero": "nombre del pasajero",
       "recogida": "nombre del punto de recogida",
       "destino": "nombre del destino",
-      "hora_recogida": "HH:MM si tiene hora de recogida/cita o null",
-      "llegar_antes_de": "HH:MM si dice 'llegar antes de' o null",
+      "hora_recogida": "HH:MM si es hora de recogida (no cita médica ni llegada requerida) o null",
+      "llegar_antes_de": "HH:MM si dice 'llegar antes de', 'cita' (p. ej. cita médica) o vuelo, o null",
       "edad": 78,
       "maletas_grandes": 0,
       "observaciones": "texto breve con notas adicionales o null"

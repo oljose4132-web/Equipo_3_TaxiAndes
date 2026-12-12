@@ -14,6 +14,8 @@
     python -m taxiandes.probar ruta 07:45 maletas_ana=3          # control de capacidad
     python -m taxiandes.probar agenda [ruta_imagen]              # lee agenda con Gemini Vision
     python -m taxiandes.probar registro                          # prueba control + registro .txt
+    python -m taxiandes.probar chat                              # chat interactivo con el orquestador
+    python -m taxiandes.probar orquestador "¿Cuánto es la carrera mínima en la noche?"
 """
 from __future__ import annotations
 
@@ -142,7 +144,13 @@ def registro() -> None:
 
 
 def main() -> None:
-    if len(sys.argv) >= 2 and sys.argv[1] == "cobro":
+    if len(sys.argv) >= 2 and sys.argv[1] == "chat":
+        from . import orquestador
+        orquestador.chatear()
+    elif len(sys.argv) >= 3 and sys.argv[1] == "orquestador":
+        from . import orquestador
+        orquestador.consultar(" ".join(sys.argv[2:]))
+    elif len(sys.argv) >= 2 and sys.argv[1] == "cobro":
         cobro(sys.argv[2:])
     elif len(sys.argv) >= 2 and sys.argv[1] == "viaje":
         viaje(sys.argv[2:])

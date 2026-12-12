@@ -1,0 +1,2 @@
+CAR-0001 | 2026-12-11 21:30:45 | Luis | Mercado la Floresta -> Mercado Central | inicio 08:30 | 3.10 km | espera 0 min | tarifa diurna | USD 1.75
+CAR-0002 | 2026-12-11 21:53:41 | Carlos Vega | La Floresta -> Mercado Central | inicio 08:30 | 3.20 km | espera 0 min | tarifa diurna | USD 1.80
