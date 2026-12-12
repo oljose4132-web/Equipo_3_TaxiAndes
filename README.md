@@ -46,12 +46,17 @@ Asistente conversacional multi-agente construido con **LangChain 1.x** (`create_
 
 ## Instalación y ejecución
 
-> **Importante:** Todos los comandos se ejecutan desde la carpeta `Equipo_3_TaxiAndes/` usando **Python 3.12**.
+> **Importante:** Todos los comandos se ejecutan desde la carpeta `Equipo_3_TaxiAndes/` usando **Python 3.12 o superior** dentro de un entorno virtual (`.venv`).
 
 ```powershell
 cd Equipo_3_TaxiAndes
-py -3.12 -m pip install -r requirements.txt
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r requirements.txt
 ```
+
+> Si PowerShell bloquea `Activate.ps1` por permisos de ejecución, ejecuta antes: `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` y vuelve a activar el entorno.
 
 Configurar la API key en `.env` (en la raíz de `Equipo_3_TaxiAndes/`):
 
@@ -62,39 +67,39 @@ GOOGLE_API_KEY=tu_clave_de_google_ai_studio
 ### 1. Indexar la base vectorial (solo si `chroma_db/` no existe o cambian los `.txt`)
 
 ```powershell
-py -3.12 -m taxiandes.indexar
+python -m taxiandes.indexar
 ```
 
 ### 2. Iniciar el chat del orquestador
 
 ```powershell
 # Chat interactivo con memoria multi-turno
-py -3.12 -m taxiandes.orquestador
+python -m taxiandes.orquestador
 
 # Chat con observabilidad en Arize Phoenix (localhost:6006)
-py -3.12 -m taxiandes.orquestador --phoenix
+python -m taxiandes.orquestador --phoenix
 
 # Consulta puntual desde CLI
-py -3.12 -m taxiandes.orquestador -q "¿Cuánto es la carrera mínima en la noche?"
+python -m taxiandes.orquestador -q "¿Cuánto es la carrera mínima en la noche?"
 
 # Atajo desde taxiandes.probar
-py -3.12 -m taxiandes.probar chat
+python -m taxiandes.probar chat
 ```
 
 ### 3. Pruebas unitarias (sin API key)
 
 ```powershell
-py -3.12 -m unittest discover -s tests -t . -v
+python -m unittest discover -s tests -t . -v
 ```
 
 ### 4. Evaluación integral con LLM-as-Judge, seguridad y Phoenix
 
 ```powershell
 # Casos de control + memoria multi-turno + pruebas de prompt injection
-py -3.12 -m taxiandes.evaluacion --guardar
+python -m taxiandes.evaluacion --guardar
 
 # Incluye flujo completo de agenda_carreras.png y trazas en Phoenix
-py -3.12 -m taxiandes.evaluacion --escenario --phoenix --guardar
+python -m taxiandes.evaluacion --escenario --phoenix --guardar
 ```
 
 ---
@@ -106,12 +111,12 @@ py -3.12 -m taxiandes.evaluacion --escenario --phoenix --guardar
 - **Lugares:** 1 chunk por ficha (267 paradas de taxi + 198 lugares de referencia + 23 frecuentes = 488 fichas). `LATITUD`, `LONGITUD` y `nodo_grafo` van únicamente a la **metadata**, no al texto embebido.
 - **Métrica:** similitud coseno en Chroma (`hnsw:space: cosine`).
 - **Parámetros (`taxiandes/config.py`):** `TOP_K_NORMATIVA = 6` (para no perder la sección de descuentos cuando una pregunta combina varias reglas), `TOP_K_LUGARES = 5`, `MARGEN_AMBIGUEDAD = 0.03`, `SIMILITUD_MINIMA_LUGAR = 0.55`, `temperature = 0` y `THINKING_BUDGET = 1024`.
-- Ver experimentos detallados en [`docs/resultados_experimentos.md`](docs/resultados_experimentos.md) y [`docs/agentes_normativa_y_lugares.md`](docs/agentes_normativa_y_lugares.md).
+- Ver experimentos detallados en [`Equipo_3_TaxiAndes/docs/resultados_experimentos.md`](Equipo_3_TaxiAndes/docs/resultados_experimentos.md) y [`Equipo_3_TaxiAndes/docs/agentes_normativa_y_lugares.md`](Equipo_3_TaxiAndes/docs/agentes_normativa_y_lugares.md).
 
 ### Algoritmo de rutas y comparación
 - Distancias reales por calles mediante **Dijkstra** sobre `datos_mapa/grafo_taxiandes_drive.graphml` (43 643 nodos y 104 462 aristas), usando velocidades del Reglamento (sección 5) evaluadas minuto a minuto según franja pico.
 - Optimización exacta por **fuerza bruta** sobre las $n!$ permutaciones (para 5 carreras: $5! = 120$ órdenes), priorizando primero el cumplimiento de horarios según prioridad (Reglamento, sección 6) y desempatando por menor kilometraje en vacío.
-- **Comparación en el escenario de la agenda** ([`docs/resultados_rutas.md`](docs/resultados_rutas.md)):
+- **Comparación en el escenario de la agenda** ([`Equipo_3_TaxiAndes/docs/resultados_rutas.md`](Equipo_3_TaxiAndes/docs/resultados_rutas.md)):
   - **Fuerza bruta con horarios (sugerido):** Luis → Marta → Ana → Jorge → Sra. Carmen — **26,01 km en vacío** (cumple todos los horarios).
   - **Vecino más cercano:** 21,95 km en vacío, pero **inválido** (Marta llega 1 min tarde al hospital y Luis es recogido con 226 min de retraso).
   - **Orden de la agenda:** 23,41 km en vacío, pero **inválido** (incumple Luis y Marta).
