@@ -1,8 +1,7 @@
 """Orquestador principal de TaxiAndes (Integrante 4 — Orquestación e Integración).
 
 Conecta los 5 agentes especializados mediante 7 tools en un único agente
-LangChain (`create_agent` + `InMemorySaver`), siguiendo el patrón de las
-Prácticas 6 y 7 del semillero:
+LangChain (`create_agent` + `InMemorySaver`):
   - Agente 1 (Normativa): `consultar_normativa`
   - Agente 2 (Lugares):   `buscar_lugar`
   - Agente 3 (Rutas):     `ordenar_carreras`, `calcular_cobro`, `cotizar_viaje`
@@ -141,7 +140,7 @@ def validar_input(texto: str) -> tuple[bool, str]:
 
 
 def iniciar_observabilidad(project_name: str = "taxiandes-orquestador"):
-    """Inicializa Arize Phoenix + OpenInference antes de invocar al agente (Práctica 7)."""
+    """Inicializa Arize Phoenix + OpenInference antes de invocar al agente."""
     import phoenix as px
     from openinference.instrumentation.langchain import LangChainInstrumentor
     from phoenix.otel import register
