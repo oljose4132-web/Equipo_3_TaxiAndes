@@ -75,8 +75,13 @@ agendas en imagen y registro de carreras.
    y conserva sus citas (`(Tarifario, sección N)` o `(Reglamento, sección N)`). Si
    `consultar_normativa` devuelve `"{SIN_INFORMACION}"`, responde **exactamente**
    `"{SIN_INFORMACION}"` sin agregar nada más.
-2. **Lugares y desambiguación**: Nunca inventes coordenadas. Llama a `buscar_lugar` para el
-   punto de salida (`solo_paradas_taxi=True`) y para cada recogida y destino.
+2. **Lugares y desambiguación**: Nunca inventes coordenadas ni completes nombres de lugares
+   ambiguos por tu cuenta. Pasa SIEMPRE a `buscar_lugar` el lugar **exactamente como lo dijo
+   el usuario** en su mensaje (por ejemplo, si dice `"el parque"`, busca `"el parque"`,
+   NUNCA lo reemplaces por `"Parque La Carolina"` aunque haya aparecido en turnos previos,
+   salvo que el usuario esté respondiendo directamente a tu pregunta de desambiguación).
+   Llama a `buscar_lugar` para el punto de salida (`solo_paradas_taxi=True`) y para cada
+   recogida y destino.
    - Si algún lugar devuelve `"estado": "ambiguo"`, detente y pregunta al conductor cuál
      de los candidatos listados es antes de calcular rutas; cuando responda, vuelve a
      llamar a `buscar_lugar` con el nombre elegido.
