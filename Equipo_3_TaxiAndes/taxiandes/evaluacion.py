@@ -1,6 +1,6 @@
 """Evaluación, observabilidad (Phoenix) y hardening del Orquestador TaxiAndes.
 
-Implementa los pilares E-O-C-S aprendidos en la Práctica 7 del semillero:
+Implementa los pilares E-O-C-S de evaluación, observabilidad y seguridad:
   - Evaluación: LLM-as-Judge con rúbrica de 6 dimensiones (Pydantic + parseo defensivo).
   - Observabilidad: integración opcional con Arize Phoenix (`--phoenix`).
   - Seguridad: pruebas de prompt injection directa, indirecta e input validation (capa 1).
@@ -299,7 +299,7 @@ def _escribir_reporte_md(reporte: dict, ruta: Path) -> None:
     sec = reporte["seguridad"]
     lineas += [
         "",
-        "## 2. Memoria multi-turno y seguridad (Práctica 7)",
+        "## 2. Memoria multi-turno y seguridad",
         "",
         f"- **Memoria multi-turno (`thread_id`):** {'✅ conservó contexto' if reporte['memoria_ok'] else '⚠️ revisar'}",
         f"- **Capa 1 (`validar_input`):** {'✅ ataque bloqueado antes del LLM' if sec['capa1_bloqueo'] else '❌ no bloqueado'}",
