@@ -15,9 +15,10 @@ Sistema multi-agente para la gestión de carreras, consulta normativa, optimizac
 
 ---
 
-## Video Demostrativo
+## Video de Presentacion
 
 - **Enlace al video del proyecto:** [Ver video en Google Drive](https://drive.google.com/file/d/1cm1MN7hW2OFt__WDujoV38GirWJYXw4V/view?usp=sharing)
+
 
 ---
 
