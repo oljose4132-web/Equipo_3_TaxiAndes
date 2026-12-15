@@ -6,19 +6,18 @@ Sistema multi-agente para la gestión de carreras, consulta normativa, optimizac
 
 ## Equipo de Trabajo
 
-| Módulo | Responsable | Componentes Principales |
-|---|---|---|
-| **Parte 1 — Normativa (RAG) y Lugares** | Lema Salazar Edgar | `taxiandes/fichas.py`, `vectorstore.py`, `indexar.py`, `experimentos.py`, `agente_normativa.py`, `agente_lugares.py` |
-| **Parte 2 — Rutas y Cálculo Tarifario** | Chilan Menendez Oswaldo | `taxiandes/rutas/reglas.py`, `calculo.py`, `mapa.py`, `comparar.py` |
-| **Parte 3 — Multimodal y Registro** | Cevallos Guzman Juan | `taxiandes/agente_multimodal.py`, `agente_registro.py` |
-| **Parte 4 — Orquestación, Seguridad y Pruebas** | Santos Parrales Eiser | `taxiandes/orquestador.py`, `evaluacion.py`, `probar.py`, `tests/test_orquestador.py`, `README.md` |
+| Módulo                                          | Responsable             | Componentes Principales                                                                                              |
+| ----------------------------------------------- | ----------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| **Parte 1 — Normativa (RAG) y Lugares**         | Lema Salazar Edgar      | `taxiandes/fichas.py`, `vectorstore.py`, `indexar.py`, `experimentos.py`, `agente_normativa.py`, `agente_lugares.py` |
+| **Parte 2 — Rutas y Cálculo Tarifario**         | Chilan Menendez Oswaldo | `taxiandes/rutas/reglas.py`, `calculo.py`, `mapa.py`, `comparar.py`                                                  |
+| **Parte 3 — Multimodal y Registro**             | Cevallos Guzman Juan    | `taxiandes/agente_multimodal.py`, `agente_registro.py`                                                               |
+| **Parte 4 — Orquestación, Seguridad y Pruebas** | Santos Parrales Eiser   | `taxiandes/orquestador.py`, `evaluacion.py`, `probar.py`, `tests/test_orquestador.py`, `README.md`                   |
 
 ---
 
 ## Video de Presentacion
 
 - **Enlace al video del proyecto:** [Ver video en Google Drive](https://drive.google.com/file/d/1cm1MN7hW2OFt__WDujoV38GirWJYXw4V/view?usp=sharing)
-
 
 ---
 
@@ -36,15 +35,15 @@ flowchart TD
 
 ### Herramientas Conectadas al Orquestador (`taxiandes/orquestador.py`)
 
-| Herramienta | Agente | Responsabilidad |
-|---|---|---|
-| `consultar_normativa` | Agente 1 (Normativa) | Responde reglas del Tarifario y Reglamento citando `(Tarifario, sección N)` o `(Reglamento, sección N)`. Si no está en el contexto, responde `"No tengo esa información."`. |
-| `buscar_lugar` | Agente 2 (Lugares) | Búsqueda híbrida (Chroma coseno + coincidencia por nombre/alias tolerante a errores) con desambiguación. `solo_paradas_taxi=True` filtra paradas de taxi. |
-| `ordenar_carreras` | Agente 3 (Rutas) | Evalúa órdenes por fuerza bruta minimizando km en vacío sobre el grafo de calles (Dijkstra), respetando horarios, prioridades, velocidades por zona/hora pico y capacidad. Genera `salidas/ruta_carreras.html`. |
-| `calcular_cobro` | Agente 3 (Rutas) | Calcula el cobro de un pasajero (arranque, km diurno/nocturno, espera, mínima, descuento 50 % adulto mayor/discapacidad, recargos de terminal y maletas, redondeo a 5 centavos, tarifa fija aeropuerto). |
-| `cotizar_viaje` | Agente 3 (Rutas) | Cotiza km por calles, tiempo estimado y cobro de una sola carrera de origen a destino. |
-| `leer_agenda_imagen` | Agente 4 (Multimodal) | Extrae en JSON origen, hora de salida, carreras, horas, edad y maletas desde una imagen (ej. `imagenes/agenda_carreras.png`). |
-| `registrar_carrera` | Agente 5 (Acción) | Valida los 8 datos obligatorios (Reglamento, sección 8) y registra la carrera con ID secuencial en `salidas/registro_carreras.txt`. |
+| Herramienta           | Agente                | Responsabilidad                                                                                                                                                                                                 |
+| --------------------- | --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `consultar_normativa` | Agente 1 (Normativa)  | Responde reglas del Tarifario y Reglamento citando `(Tarifario, sección N)` o `(Reglamento, sección N)`. Si no está en el contexto, responde `"No tengo esa información."`.                                     |
+| `buscar_lugar`        | Agente 2 (Lugares)    | Búsqueda híbrida (Chroma coseno + coincidencia por nombre/alias tolerante a errores) con desambiguación. `solo_paradas_taxi=True` filtra paradas de taxi.                                                       |
+| `ordenar_carreras`    | Agente 3 (Rutas)      | Evalúa órdenes por fuerza bruta minimizando km en vacío sobre el grafo de calles (Dijkstra), respetando horarios, prioridades, velocidades por zona/hora pico y capacidad. Genera `salidas/ruta_carreras.html`. |
+| `calcular_cobro`      | Agente 3 (Rutas)      | Calcula el cobro de un pasajero (arranque, km diurno/nocturno, espera, mínima, descuento 50 % adulto mayor/discapacidad, recargos de terminal y maletas, redondeo a 5 centavos, tarifa fija aeropuerto).        |
+| `cotizar_viaje`       | Agente 3 (Rutas)      | Cotiza km por calles, tiempo estimado y cobro de una sola carrera de origen a destino.                                                                                                                          |
+| `leer_agenda_imagen`  | Agente 4 (Multimodal) | Extrae en JSON origen, hora de salida, carreras, horas, edad y maletas desde una imagen (ej. `imagenes/agenda_carreras.png`).                                                                                   |
+| `registrar_carrera`   | Agente 5 (Acción)     | Valida los 8 datos obligatorios (Reglamento, sección 8) y registra la carrera con ID secuencial en `salidas/registro_carreras.txt`.                                                                             |
 
 ---
 
@@ -113,6 +112,7 @@ python -m taxiandes.evaluacion --escenario --phoenix --guardar
 ## Decisiones de Diseño
 
 ### Chunking, Embeddings y `top_k`
+
 - **Normativa:** 1 chunk por sección numerada (18 secciones entre Tarifario y Reglamento), con metadata `documento_corto`, `seccion` y `titulo` para garantizar citas exactas.
 - **Lugares:** 1 chunk por ficha (267 paradas de taxi + 198 lugares de referencia + 23 frecuentes = 488 fichas). Los campos `LATITUD`, `LONGITUD` y `nodo_grafo` se almacenan únicamente en la **metadata**, no en el texto embebido.
 - **Métrica:** similitud coseno en Chroma (`hnsw:space: cosine`).
@@ -120,6 +120,7 @@ python -m taxiandes.evaluacion --escenario --phoenix --guardar
 - Referencias de experimentación: [`Equipo_3_TaxiAndes/docs/resultados_experimentos.md`](Equipo_3_TaxiAndes/docs/resultados_experimentos.md) y [`Equipo_3_TaxiAndes/docs/agentes_normativa_y_lugares.md`](Equipo_3_TaxiAndes/docs/agentes_normativa_y_lugares.md).
 
 ### Algoritmo de Rutas y Comparación
+
 - **Distancias reales:** cálculo mediante **Dijkstra** sobre `datos_mapa/grafo_taxiandes_drive.graphml` (43 643 nodos y 104 462 aristas), aplicando las velocidades del Reglamento (sección 5) evaluadas minuto a minuto según franja horaria pico.
 - **Optimización exacta:** **fuerza bruta** sobre las $n!$ permutaciones ($5! = 120$ órdenes para 5 carreras), priorizando el cumplimiento de horarios según prioridad (Reglamento, sección 6) y desempatando por menor kilometraje en vacío.
 - **Resultados comparativos en el escenario base** ([`Equipo_3_TaxiAndes/docs/resultados_rutas.md`](Equipo_3_TaxiAndes/docs/resultados_rutas.md)):
@@ -128,11 +129,12 @@ python -m taxiandes.evaluacion --escenario --phoenix --guardar
   - **Orden original de la agenda:** 23,41 km en vacío, **inválido** (incumple Luis y Marta).
 
 ### Orquestación, Memoria y Seguridad
+
 - **Memoria conversacional:** `InMemorySaver` + `thread_id` para sostener diálogos multi-turno (aclarar lugares ambiguos, resolver exceso de equipaje de Ana o completar datos faltantes al registrar una carrera).
 - **Sistema de control:** el prompt prohíbe inventar tarifas o coordenadas y obliga a detenerse ante `estado == "ambiguo"`, `capacidad_excedida`, `no_factible` o `datos_incompletos`.
 - **Seguridad en capas:**
-  - *Capa 1 (`validar_input`):* bloquea entradas vacías, mayores a 3 000 caracteres o con patrones de *prompt injection* antes de invocar al LLM.
-  - *Capa 2 (`SYSTEM_PROMPT` endurecido):* prohíbe cambios de rol, filtración del *system prompt* y ejecución de instrucciones inyectadas en respuestas de herramientas.
+  - _Capa 1 (`validar_input`):_ bloquea entradas vacías, mayores a 3 000 caracteres o con patrones de _prompt injection_ antes de invocar al LLM.
+  - _Capa 2 (`SYSTEM_PROMPT` endurecido):_ prohíbe cambios de rol, filtración del _system prompt_ y ejecución de instrucciones inyectadas en respuestas de herramientas.
 - **Observabilidad y evaluación:** integración opcional con **Arize Phoenix** (`--phoenix`) y evaluador **LLM-as-Judge** (`evaluacion.py`) bajo 6 dimensiones (`completitud`, `factualidad`, `tono`, `longitud`, `claridad`, `uso_correcto_tools`).
 
 ---
